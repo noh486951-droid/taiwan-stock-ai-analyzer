@@ -2510,10 +2510,10 @@
     "day_crash_exit_pct_individual": -5.0,
     "daily_individual_entry_limit": 3
   },
-  "engine_updated_at": "2026-12-01 14:42:47",
+  "engine_updated_at": "2026-12-02 09:03:48",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-01 14:42:47",
+    "timestamp": "2026-12-02 09:03:48",
     "summary": "自選股清單為空",
     "reason_zh": "沒有自選股可供 AI 掃描，請先加入自選股。",
     "exits": 0,
@@ -2523,27 +2523,27 @@
     "evaluated_symbols": 0,
     "market_regime": "range",
     "market_regime_zh": "盤整",
-    "taiex": 41540.04,
-    "taiex_ma20": 40582.97,
-    "taiex_ma60": 44962.6,
+    "taiex": 41119.55,
+    "taiex_ma20": 40671.35,
+    "taiex_ma60": 45052.75,
     "dynamic_threshold": 85,
     "base_threshold": 80,
     "regime_winrate": 0.286,
     "regime_sample_count": 14,
     "macro_risk": {
       "level": "normal",
-      "score": 2,
+      "score": 4,
       "triggers": [
-        "美 10 年期殖利率 4.92%（偏高）",
-        "USD/TWD 32.86（新台幣偏弱）"
+        "美 10 年期殖利率 5.05%（資金成本壓力）",
+        "USD/TWD 32.91（新台幣偏弱）"
       ],
       "details": {
-        "vix": 21.96,
-        "us10y": 4.92,
-        "usd_twd": 32.86,
-        "nvda_change": 1.37,
-        "sox_change": 2.74,
-        "taiex_change": 1.02
+        "vix": 19.26,
+        "us10y": 5.05,
+        "usd_twd": 32.91,
+        "nvda_change": 2.7,
+        "sox_change": 4.71,
+        "taiex_change": 4.61
       }
     },
     "macro_level_zh": "正常",
@@ -3750,23 +3750,33 @@
       "total_trades": 88,
       "wins": 45,
       "win_rate": 51.1
+    },
+    {
+      "date": "2026-12-02",
+      "total_assets": 1085804.0,
+      "cash": 1085804.0,
+      "positions_value": 0,
+      "positions_count": 0,
+      "total_trades": 88,
+      "wins": 45,
+      "win_rate": 51.1
     }
   ],
   "defense_mode": {
     "level": "normal",
     "reasons": [
-      "新台幣急貶 USD/TWD 32.86",
-      "⚡台股脫鉤：TAIEX 當日 +1.02% 無視美股隔夜，防禦 defensive→normal"
+      "新台幣急貶 USD/TWD 32.91",
+      "⚡台股脫鉤：TAIEX 當日 +4.61% 無視美股隔夜，防禦 defensive→normal"
     ],
     "triggers": {
-      "nvda": 1.37,
-      "sox": 2.74,
+      "nvda": 2.7,
+      "sox": 4.71,
       "nasdaq": null,
-      "taiex": 1.02,
-      "vix": 21.96,
-      "usd_twd": 32.86,
-      "us_worst": 1.37
+      "taiex": 4.61,
+      "vix": 19.26,
+      "usd_twd": 32.91,
+      "us_worst": 2.7
     },
-    "updated_at": "2026-12-01 14:42:47"
+    "updated_at": "2026-12-02 09:03:48"
   }
 }
