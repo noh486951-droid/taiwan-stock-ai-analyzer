@@ -2510,10 +2510,10 @@
     "day_crash_exit_pct_individual": -5.0,
     "daily_individual_entry_limit": 3
   },
-  "engine_updated_at": "2026-12-04 13:33:49",
+  "engine_updated_at": "2026-12-04 14:43:57",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-04 13:33:49",
+    "timestamp": "2026-12-04 14:43:57",
     "summary": "自選股清單為空",
     "reason_zh": "沒有自選股可供 AI 掃描，請先加入自選股。",
     "exits": 0,
@@ -2523,30 +2523,31 @@
     "evaluated_symbols": 0,
     "market_regime": "range",
     "market_regime_zh": "盤整",
-    "taiex": 41596.81,
-    "taiex_ma20": 40616.3,
-    "taiex_ma60": 44734.57,
+    "taiex": 40963.46,
+    "taiex_ma20": 40584.64,
+    "taiex_ma60": 44724.02,
     "dynamic_threshold": 85,
     "base_threshold": 80,
     "regime_winrate": 0.286,
     "regime_sample_count": 14,
     "macro_risk": {
-      "level": "normal",
-      "score": 4,
+      "level": "defensive",
+      "score": 8,
       "triggers": [
         "美 10 年期殖利率 5.08%（資金成本壓力）",
-        "USD/TWD 32.96（新台幣偏弱）"
+        "USD/TWD 33.02（新台幣大幅貶值）",
+        "加權指數重挫 -2.57%"
       ],
       "details": {
         "vix": 18.46,
         "us10y": 5.08,
-        "usd_twd": 32.96,
+        "usd_twd": 33.02,
         "nvda_change": -0.76,
         "sox_change": 3.9,
-        "taiex_change": -1.06
+        "taiex_change": -2.57
       }
     },
-    "macro_level_zh": "正常",
+    "macro_level_zh": "防禦（縮減部位）",
     "sector_concentration": {}
   },
   "initialized": true,
@@ -3785,17 +3786,18 @@
   "defense_mode": {
     "level": "defensive",
     "reasons": [
-      "新台幣急貶 USD/TWD 32.96"
+      "TAIEX 跌幅 -2.57% (≤-1.5%)",
+      "新台幣急貶 USD/TWD 33.02"
     ],
     "triggers": {
       "nvda": -0.76,
       "sox": 3.9,
       "nasdaq": null,
-      "taiex": -1.06,
+      "taiex": -2.57,
       "vix": 18.46,
-      "usd_twd": 32.96,
+      "usd_twd": 33.02,
       "us_worst": -0.76
     },
-    "updated_at": "2026-12-04 13:33:49"
+    "updated_at": "2026-12-04 14:43:57"
   }
 }
