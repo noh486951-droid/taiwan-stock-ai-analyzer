@@ -2510,10 +2510,10 @@
     "day_crash_exit_pct_individual": -5.0,
     "daily_individual_entry_limit": 3
   },
-  "engine_updated_at": "2026-12-04 14:43:57",
+  "engine_updated_at": "2026-12-07 09:04:03",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-04 14:43:57",
+    "timestamp": "2026-12-07 09:04:03",
     "summary": "自選股清單為空",
     "reason_zh": "沒有自選股可供 AI 掃描，請先加入自選股。",
     "exits": 0,
@@ -2532,18 +2532,19 @@
     "regime_sample_count": 14,
     "macro_risk": {
       "level": "defensive",
-      "score": 8,
+      "score": 11,
       "triggers": [
-        "美 10 年期殖利率 5.08%（資金成本壓力）",
-        "USD/TWD 33.02（新台幣大幅貶值）",
+        "美 10 年期殖利率 5.02%（資金成本壓力）",
+        "USD/TWD 33.04（新台幣大幅貶值）",
+        "美股龍頭暴跌（NVDA/SOX 最差 -7.81%）",
         "加權指數重挫 -2.57%"
       ],
       "details": {
-        "vix": 18.46,
-        "us10y": 5.08,
-        "usd_twd": 33.02,
-        "nvda_change": -0.76,
-        "sox_change": 3.9,
+        "vix": 21.67,
+        "us10y": 5.02,
+        "usd_twd": 33.04,
+        "nvda_change": -7.81,
+        "sox_change": -6.4,
         "taiex_change": -2.57
       }
     },
@@ -3781,23 +3782,32 @@
       "total_trades": 88,
       "wins": 45,
       "win_rate": 51.1
+    },
+    {
+      "date": "2026-12-07",
+      "total_assets": 1085804.0,
+      "cash": 1085804.0,
+      "positions_value": 0,
+      "positions_count": 0,
+      "total_trades": 88,
+      "wins": 45,
+      "win_rate": 51.1
     }
   ],
   "defense_mode": {
-    "level": "defensive",
+    "level": "extreme",
     "reasons": [
-      "TAIEX 跌幅 -2.57% (≤-1.5%)",
-      "新台幣急貶 USD/TWD 33.02"
+      "美股龍頭崩盤 -7.81% (≤-4%)"
     ],
     "triggers": {
-      "nvda": -0.76,
-      "sox": 3.9,
+      "nvda": -7.81,
+      "sox": -6.4,
       "nasdaq": null,
       "taiex": -2.57,
-      "vix": 18.46,
-      "usd_twd": 33.02,
-      "us_worst": -0.76
+      "vix": 21.67,
+      "usd_twd": 33.04,
+      "us_worst": -7.81
     },
-    "updated_at": "2026-12-04 14:43:57"
+    "updated_at": "2026-12-07 09:04:03"
   }
 }
