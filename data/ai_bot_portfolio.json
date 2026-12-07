@@ -2510,10 +2510,10 @@
     "day_crash_exit_pct_individual": -5.0,
     "daily_individual_entry_limit": 3
   },
-  "engine_updated_at": "2026-12-07 10:04:03",
+  "engine_updated_at": "2026-12-07 10:13:40",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-07 10:04:03",
+    "timestamp": "2026-12-07 10:13:40",
     "summary": "自選股清單為空",
     "reason_zh": "沒有自選股可供 AI 掃描，請先加入自選股。",
     "exits": 0,
@@ -2521,31 +2521,31 @@
     "reasons_breakdown": {},
     "pending_confirms_count": 0,
     "evaluated_symbols": 0,
-    "market_regime": "range",
-    "market_regime_zh": "盤整",
-    "taiex": 40963.46,
-    "taiex_ma20": 40584.64,
-    "taiex_ma60": 44724.02,
-    "dynamic_threshold": 85,
+    "market_regime": "bear",
+    "market_regime_zh": "空頭（跌破 20MA）",
+    "taiex": 39244.55,
+    "taiex_ma20": 40463.78,
+    "taiex_ma60": 44589.32,
+    "dynamic_threshold": 80,
     "base_threshold": 80,
-    "regime_winrate": 0.286,
-    "regime_sample_count": 14,
+    "regime_winrate": null,
+    "regime_sample_count": 2,
     "macro_risk": {
       "level": "defensive",
-      "score": 11,
+      "score": 9,
       "triggers": [
         "美 10 年期殖利率 5.02%（資金成本壓力）",
-        "USD/TWD 33.04（新台幣大幅貶值）",
+        "USD/TWD 32.98（新台幣偏弱）",
         "美股龍頭暴跌（NVDA/SOX 最差 -7.81%）",
-        "加權指數重挫 -2.57%"
+        "加權指數重挫 -4.20%"
       ],
       "details": {
         "vix": 21.67,
         "us10y": 5.02,
-        "usd_twd": 33.04,
+        "usd_twd": 32.98,
         "nvda_change": -7.81,
         "sox_change": -6.4,
-        "taiex_change": -2.57
+        "taiex_change": -4.2
       }
     },
     "macro_level_zh": "防禦（縮減部位）",
@@ -3797,17 +3797,18 @@
   "defense_mode": {
     "level": "extreme",
     "reasons": [
-      "美股龍頭崩盤 -7.81% (≤-4%)"
+      "美股龍頭崩盤 -7.81% (≤-4%)",
+      "TAIEX 當日 -4.20% (≤-3%)"
     ],
     "triggers": {
       "nvda": -7.81,
       "sox": -6.4,
       "nasdaq": null,
-      "taiex": -2.57,
+      "taiex": -4.2,
       "vix": 21.67,
-      "usd_twd": 33.04,
+      "usd_twd": 32.98,
       "us_worst": -7.81
     },
-    "updated_at": "2026-12-07 10:04:03"
+    "updated_at": "2026-12-07 10:13:40"
   }
 }
