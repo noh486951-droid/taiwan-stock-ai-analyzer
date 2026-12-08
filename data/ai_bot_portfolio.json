@@ -2510,10 +2510,10 @@
     "day_crash_exit_pct_individual": -5.0,
     "daily_individual_entry_limit": 3
   },
-  "engine_updated_at": "2026-12-08 10:04:53",
+  "engine_updated_at": "2026-12-08 10:13:21",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-08 10:04:53",
+    "timestamp": "2026-12-08 10:13:21",
     "summary": "自選股清單為空",
     "reason_zh": "沒有自選股可供 AI 掃描，請先加入自選股。",
     "exits": 0,
@@ -2521,34 +2521,33 @@
     "reasons_breakdown": {},
     "pending_confirms_count": 0,
     "evaluated_symbols": 0,
-    "market_regime": "range",
-    "market_regime_zh": "盤整",
-    "taiex": 40963.46,
-    "taiex_ma20": 40584.64,
-    "taiex_ma60": 44724.02,
-    "dynamic_threshold": 85,
+    "market_regime": "bear",
+    "market_regime_zh": "空頭（跌破 20MA）",
+    "taiex": 38916.34,
+    "taiex_ma20": 40447.37,
+    "taiex_ma60": 44583.85,
+    "dynamic_threshold": 80,
     "base_threshold": 80,
-    "regime_winrate": 0.286,
-    "regime_sample_count": 14,
+    "regime_winrate": null,
+    "regime_sample_count": 2,
     "macro_risk": {
-      "level": "defensive",
-      "score": 9,
+      "level": "elevated",
+      "score": 6,
       "triggers": [
         "美 10 年期殖利率 5.00%（資金成本壓力）",
-        "USD/TWD 32.96（新台幣偏弱）",
-        "美股龍頭暴跌（NVDA/SOX 最差 -5.72%）",
-        "加權指數重挫 -2.57%"
+        "USD/TWD 32.99（新台幣偏弱）",
+        "加權指數重挫 -5.00%"
       ],
       "details": {
         "vix": 23.26,
         "us10y": 5.0,
-        "usd_twd": 32.96,
-        "nvda_change": -5.72,
+        "usd_twd": 32.99,
+        "nvda_change": NaN,
         "sox_change": -3.96,
-        "taiex_change": -2.57
+        "taiex_change": -5.0
       }
     },
-    "macro_level_zh": "防禦（縮減部位）",
+    "macro_level_zh": "警戒（門檻加嚴）",
     "sector_concentration": {}
   },
   "initialized": true,
@@ -3807,17 +3806,17 @@
   "defense_mode": {
     "level": "extreme",
     "reasons": [
-      "美股龍頭崩盤 -5.72% (≤-4%)"
+      "TAIEX 當日 -5.00% (≤-3%)"
     ],
     "triggers": {
-      "nvda": -5.72,
+      "nvda": null,
       "sox": -3.96,
       "nasdaq": null,
-      "taiex": -2.57,
+      "taiex": -5.0,
       "vix": 23.26,
-      "usd_twd": 32.96,
-      "us_worst": -5.72
+      "usd_twd": 32.99,
+      "us_worst": -3.96
     },
-    "updated_at": "2026-12-08 10:04:53"
+    "updated_at": "2026-12-08 10:13:21"
   }
 }
