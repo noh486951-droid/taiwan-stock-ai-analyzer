@@ -1,81 +1,81 @@
 {
-  "updated_at": "2026-12-09 22:41:16",
+  "updated_at": "2026-12-10 05:36:59",
   "giants": [
     {
       "name": "NVDA",
-      "price": 133.06,
-      "change_pct": 2.46,
+      "price": 132.82,
+      "change_pct": 2.28,
       "severity": "low",
       "date": "2026-12-09"
     },
     {
       "name": "AAPL",
-      "price": 351.78,
-      "change_pct": -0.64,
+      "price": 352.27,
+      "change_pct": -0.5,
       "severity": null,
       "date": "2026-12-09"
     },
     {
       "name": "TSLA",
-      "price": 359.84,
-      "change_pct": -1.33,
-      "severity": null,
+      "price": 349.02,
+      "change_pct": -4.3,
+      "severity": "medium",
       "date": "2026-12-09"
     },
     {
       "name": "AVGO",
-      "price": 316.3,
-      "change_pct": 1.37,
+      "price": 316.37,
+      "change_pct": 1.39,
       "severity": null,
       "date": "2026-12-09"
     },
     {
       "name": "META",
-      "price": 657.26,
-      "change_pct": -0.51,
+      "price": 651.17,
+      "change_pct": -1.43,
       "severity": null,
       "date": "2026-12-09"
     },
     {
       "name": "AMD",
-      "price": 423.95,
-      "change_pct": 1.19,
-      "severity": null,
+      "price": 437.85,
+      "change_pct": 4.51,
+      "severity": "medium",
       "date": "2026-12-09"
     },
     {
       "name": "MU",
-      "price": 701.5,
-      "change_pct": 5.46,
+      "price": 739.08,
+      "change_pct": 11.11,
       "severity": "high",
       "date": "2026-12-09"
     },
     {
       "name": "GOOGL",
-      "price": 284.15,
-      "change_pct": -0.14,
+      "price": 282.54,
+      "change_pct": -0.71,
       "severity": null,
       "date": "2026-12-09"
     },
     {
       "name": "MSFT",
-      "price": 465.9,
-      "change_pct": -2.3,
-      "severity": "low",
+      "price": 457.89,
+      "change_pct": -3.98,
+      "severity": "medium",
       "date": "2026-12-09"
     },
     {
       "name": "SOX",
-      "price": 9096.89,
-      "change_pct": 1.83,
-      "severity": "low",
+      "price": 9228.14,
+      "change_pct": 3.29,
+      "severity": "medium",
       "date": "2026-12-09"
     }
   ],
   "supply_chain_alerts": [
     {
       "us": "MU",
-      "us_change_pct": 5.46,
+      "us_change_pct": 11.11,
       "us_direction": "大漲",
       "severity": "high",
       "tw_targets": [
@@ -92,11 +92,155 @@
           "note": "記憶體通路"
         }
       ],
-      "expected_impact": "🚀 MU 隔夜大漲 +5.46%，台股供應鏈開盤受激勵"
+      "expected_impact": "🚀 MU 隔夜大漲 +11.11%，台股供應鏈開盤受激勵"
+    },
+    {
+      "us": "AMD",
+      "us_change_pct": 4.51,
+      "us_direction": "大漲",
+      "severity": "medium",
+      "tw_targets": [
+        {
+          "symbol": "2330.TW",
+          "name": "台積電",
+          "role": "代工",
+          "note": "MI300 / EPYC 代工"
+        },
+        {
+          "symbol": "3037.TW",
+          "name": "欣興",
+          "role": "PCB",
+          "note": "EPYC ABF 載板"
+        },
+        {
+          "symbol": "2382.TW",
+          "name": "廣達",
+          "role": "AI 伺服器",
+          "note": "MI300 ODM"
+        }
+      ],
+      "expected_impact": "🚀 AMD 隔夜大漲 +4.51%，台股供應鏈開盤受激勵"
+    },
+    {
+      "us": "TSLA",
+      "us_change_pct": -4.3,
+      "us_direction": "重挫",
+      "severity": "medium",
+      "tw_targets": [
+        {
+          "symbol": "2308.TW",
+          "name": "台達電",
+          "role": "電源",
+          "note": "車用充電 / 電源模組"
+        },
+        {
+          "symbol": "2354.TW",
+          "name": "鴻準",
+          "role": "機構件",
+          "note": "電池外殼 / 機構件"
+        },
+        {
+          "symbol": "3034.TW",
+          "name": "聯詠",
+          "role": "車用 IC",
+          "note": "車用顯示驅動"
+        },
+        {
+          "symbol": "2317.TW",
+          "name": "鴻海",
+          "role": "代工",
+          "note": "Cybertruck / 4680 電池模組部分供應"
+        },
+        {
+          "symbol": "1303.TW",
+          "name": "南亞",
+          "role": "上游",
+          "note": "電池銅箔基板上游"
+        },
+        {
+          "symbol": "2049.TW",
+          "name": "上銀",
+          "role": "機械",
+          "note": "電動車產線設備"
+        }
+      ],
+      "expected_impact": "⚠️ TSLA 隔夜重挫 -4.30%，台股供應鏈開盤可能承壓"
+    },
+    {
+      "us": "MSFT",
+      "us_change_pct": -3.98,
+      "us_direction": "重挫",
+      "severity": "medium",
+      "tw_targets": [
+        {
+          "symbol": "2330.TW",
+          "name": "台積電",
+          "role": "代工",
+          "note": "Maia / Cobalt ASIC 代工"
+        },
+        {
+          "symbol": "2382.TW",
+          "name": "廣達",
+          "role": "AI 伺服器",
+          "note": "Azure ODM"
+        },
+        {
+          "symbol": "6669.TW",
+          "name": "緯穎",
+          "role": "AI 伺服器",
+          "note": "Hyperscaler ODM"
+        }
+      ],
+      "expected_impact": "⚠️ MSFT 隔夜重挫 -3.98%，台股供應鏈開盤可能承壓"
+    },
+    {
+      "us": "SOX",
+      "us_change_pct": 3.29,
+      "us_direction": "大漲",
+      "severity": "medium",
+      "tw_targets": [
+        {
+          "symbol": "2330.TW",
+          "name": "台積電",
+          "role": "權值",
+          "note": "費半指數權重股"
+        },
+        {
+          "symbol": "2454.TW",
+          "name": "聯發科",
+          "role": "IC 設計",
+          "note": "全球前 5 大 fabless"
+        },
+        {
+          "symbol": "2303.TW",
+          "name": "聯電",
+          "role": "代工",
+          "note": "8 吋 / 28nm 主力"
+        },
+        {
+          "symbol": "3037.TW",
+          "name": "欣興",
+          "role": "PCB",
+          "note": "ABF 載板龍頭"
+        },
+        {
+          "symbol": "3008.TW",
+          "name": "大立光",
+          "role": "光學",
+          "note": "光學鏡頭"
+        },
+        {
+          "symbol": "2408.TW",
+          "name": "南亞科",
+          "role": "DRAM",
+          "note": "DRAM 廠商"
+        }
+      ],
+      "expected_impact": "🚀 SOX 隔夜大漲 +3.29%，台股供應鏈開盤受激勵"
     },
     {
       "us": "NVDA",
-      "us_change_pct": 2.46,
+      "us_change_pct": 2.28,
       "us_direction": "上漲",
       "severity": "low",
       "tw_targets": [
@@ -155,80 +299,8 @@
           "note": "Hyperscaler ODM"
         }
       ],
-      "expected_impact": "🚀 NVDA 隔夜上漲 +2.46%，台股供應鏈開盤受激勵"
-    },
-    {
-      "us": "MSFT",
-      "us_change_pct": -2.3,
-      "us_direction": "下跌",
-      "severity": "low",
-      "tw_targets": [
-        {
-          "symbol": "2330.TW",
-          "name": "台積電",
-          "role": "代工",
-          "note": "Maia / Cobalt ASIC 代工"
-        },
-        {
-          "symbol": "2382.TW",
-          "name": "廣達",
-          "role": "AI 伺服器",
-          "note": "Azure ODM"
-        },
-        {
-          "symbol": "6669.TW",
-          "name": "緯穎",
-          "role": "AI 伺服器",
-          "note": "Hyperscaler ODM"
-        }
-      ],
-      "expected_impact": "⚠️ MSFT 隔夜下跌 -2.30%，台股供應鏈開盤可能承壓"
-    },
-    {
-      "us": "SOX",
-      "us_change_pct": 1.83,
-      "us_direction": "上漲",
-      "severity": "low",
-      "tw_targets": [
-        {
-          "symbol": "2330.TW",
-          "name": "台積電",
-          "role": "權值",
-          "note": "費半指數權重股"
-        },
-        {
-          "symbol": "2454.TW",
-          "name": "聯發科",
-          "role": "IC 設計",
-          "note": "全球前 5 大 fabless"
-        },
-        {
-          "symbol": "2303.TW",
-          "name": "聯電",
-          "role": "代工",
-          "note": "8 吋 / 28nm 主力"
-        },
-        {
-          "symbol": "3037.TW",
-          "name": "欣興",
-          "role": "PCB",
-          "note": "ABF 載板龍頭"
-        },
-        {
-          "symbol": "3008.TW",
-          "name": "大立光",
-          "role": "光學",
-          "note": "光學鏡頭"
-        },
-        {
-          "symbol": "2408.TW",
-          "name": "南亞科",
-          "role": "DRAM",
-          "note": "DRAM 廠商"
-        }
-      ],
-      "expected_impact": "🚀 SOX 隔夜上漲 +1.83%，台股供應鏈開盤受激勵"
+      "expected_impact": "🚀 NVDA 隔夜上漲 +2.28%，台股供應鏈開盤受激勵"
     }
   ],
-  "summary": "昨夜 MU 大漲 +5.46%（high 級訊號）— 留意 2 檔台股供應鏈開盤反應"
+  "summary": "昨夜 MU 大漲 +11.11%（high 級訊號）— 留意 2 檔台股供應鏈開盤反應"
 }
