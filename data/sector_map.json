@@ -1,5 +1,118 @@
 {
-  "status": "error",
-  "timestamp": "2026-12-10 05:37:37",
-  "content": "族群分析產生失敗：404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3.1-flash-lite-preview is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}"
+  "timestamp": "2026-12-11 07:12:07",
+  "market_theme": "大盤面臨修正壓力，資金由權值股轉向低基期與特定題材個股避險。",
+  "sectors": [
+    {
+      "name": "半導體",
+      "trend": "弱勢",
+      "heat": 5,
+      "key_stocks": [
+        "2330.TW",
+        "2454.TW",
+        "2303.TW"
+      ],
+      "catalyst": "美股費半指數重挫，台積電ADR溢價收斂，但聯發科受惠成長動能逆勢強彈。",
+      "outlook": "短期震盪加劇，關注聯發科能否穩住權值信心。"
+    },
+    {
+      "name": "PCB與載板",
+      "trend": "弱勢",
+      "heat": 4,
+      "key_stocks": [
+        "2368.TW",
+        "3037.TW",
+        "8046.TW"
+      ],
+      "catalyst": "高位階個股出現獲利了結賣壓，南電跌幅較重。",
+      "outlook": "高本益比個股面臨修正，技術面轉弱。"
+    },
+    {
+      "name": "塑膠與原物料",
+      "trend": "強勢",
+      "heat": 3,
+      "key_stocks": [
+        "1303.TW",
+        "1802.TW"
+      ],
+      "catalyst": "市場資金轉進低基期與傳產避險，台玻與南亞表現亮眼。",
+      "outlook": "短線資金簇擁，留意追高風險。"
+    },
+    {
+      "name": "自動化設備",
+      "trend": "強勢",
+      "heat": 3,
+      "key_stocks": [
+        "2464.TW"
+      ],
+      "catalyst": "AI工廠建置需求持續，設備商受惠訂單能見度。",
+      "outlook": "營收動能支撐，股價維持強勢整理。"
+    },
+    {
+      "name": "記憶體",
+      "trend": "中性",
+      "heat": 2,
+      "key_stocks": [
+        "2337.TW",
+        "2344.TW"
+      ],
+      "catalyst": "產業庫存調整進入尾聲，股價進入築底階段。",
+      "outlook": "低本益比優勢吸引買盤，等待報價反彈訊號。"
+    },
+    {
+      "name": "網通與電信",
+      "trend": "中性",
+      "heat": 2,
+      "key_stocks": [
+        "2347.TW",
+        "3380.TW",
+        "2419.TW"
+      ],
+      "catalyst": "防禦性需求顯現，中華電信ADR逆勢走揚。",
+      "outlook": "市場波動下具備避險屬性，表現相對抗跌。"
+    }
+  ],
+  "supply_chain": [
+    {
+      "chain_name": "AI 伺服器供應鏈",
+      "upstream": [
+        "2330.TW"
+      ],
+      "midstream": [
+        "3037.TW",
+        "8046.TW"
+      ],
+      "downstream": [
+        "2317.TW"
+      ],
+      "status": "受壓",
+      "reason": "美股AI板塊修正，導致供應鏈高本益比個股出現估值修正壓力。"
+    },
+    {
+      "chain_name": "半導體設備與材料",
+      "upstream": [
+        "1717.TW"
+      ],
+      "midstream": [
+        "2464.TW"
+      ],
+      "downstream": [
+        "2330.TW"
+      ],
+      "status": "受惠",
+      "reason": "台積電點名設備供貨需求，帶動相關自動化設備與耗材供應鏈成長。"
+    }
+  ],
+  "rotation_signal": "資金由高本益比的AI與PCB族群撤出，轉往塑膠、玻璃等低基期傳產及具備高成長動能的IC設計龍頭避險。",
+  "upcoming_catalysts": [
+    {
+      "date": "2026-12-17",
+      "event": "特定個股撮合限制解除",
+      "affected_sectors": [
+        "市場情緒"
+      ],
+      "expected_impact": "解除處置後可能引發波動，需觀察該個股對市場信心之影響。"
+    }
+  ],
+  "status": "success",
+  "model_used": "gemini-3.1-flash-lite"
 }
