@@ -89,13 +89,15 @@ GEMINI_API_KEYS = list(GEMINI_KEY_POOL.values())
 GEMINI_API_KEY = GEMINI_API_KEYS[0] if GEMINI_API_KEYS else None
 
 # 模型名稱
-MODEL_FLASH = 'gemini-3.1-flash-lite-preview'       # 全面改用 3.1 Flash-Lite
-MODEL_FLASH_LITE = 'gemini-3.1-flash-lite-preview'  # 全面改用 3.1 Flash-Lite
+# v13.8.0：改用正式版。預覽版只存在 v1beta，且隨時可能下架
+MODEL_FLASH = 'gemini-3.1-flash-lite'
+MODEL_FLASH_LITE = 'gemini-3.1-flash-lite'
 
 # v10.8 模型降級鏈：preview 被 503 炸穿時自動切換穩定 GA 模型
 # 邏輯：同一個模型跑完所有 key 都 503 → 降級下一個 model → 重置 key chain
 MODEL_FALLBACK_CHAIN = [
-    'gemini-3.1-flash-lite-preview',  # 首選（最新，但壓力大時常 503）
+    'gemini-3.1-flash-lite',          # 首選（正式版）
+    'gemini-3.1-flash-lite-preview',  # 同代預覽版，正式版異常時的備援
     'gemini-2.5-flash',               # 穩定 GA，保底；再不行就交給 Mistral
 ]
 
@@ -166,9 +168,12 @@ def _build_client(key_name):
     api_key = GEMINI_KEY_POOL.get(key_name)
     if not api_key:
         return None
+    # v13.8.0：明確指定 v1beta。google-genai 3.x 對 Gemini API 預設改用 v1，
+    #   而預覽版模型只存在 v1beta → 2026-12 起全部 404「not found for API version v1」。
+    #   套件沒鎖版本，GitHub Actions 每次裝最新版，某次自動升級後整個 AI 分析停擺。
     return genai.Client(
         api_key=api_key,
-        http_options={"timeout": 120_000},
+        http_options={"timeout": 120_000, "api_version": "v1beta"},
     )
 
 
@@ -235,6 +240,12 @@ def _client_key_name(client):
 _BROKEN_MODELS_THIS_RUN: set = set()
 
 
+def _is_model_not_found(err_str):
+    """模型下架 / 該 API 版本不支援時的錯誤（換 key 無效，只能換模型）"""
+    s = err_str or ''
+    return ('404' in s or 'NOT_FOUND' in s) and ('model' in s.lower())
+
+
 def gemini_generate_with_retry(client, prompt, model=None, temperature=0.5, response_mime_type="application/json", role="default"):
     """帶重試邏輯 + role-based Key 自動切換的 Gemini API 呼叫
 
@@ -284,6 +295,11 @@ def gemini_generate_with_retry(client, prompt, model=None, temperature=0.5, resp
             except Exception as e:
                 last_error = e
                 err_str = str(e)
+                # v13.8.0：模型不存在（下架或 API 版本不支援）→ 換 key 沒用，直接換下一個模型。
+                #   原本 404 被當成不可重試而整個 raise，備援鏈形同虛設。
+                if _is_model_not_found(err_str):
+                    print(f"  ⚠️ {use_model} 不存在（404），改用下一個模型: {err_str[:120]}", flush=True)
+                    break
                 retriable = any(code in err_str for code in
                     ['503', '504', '429', 'UNAVAILABLE', 'DEADLINE_EXCEEDED',
                      'overloaded', 'high demand', 'RESOURCE_EXHAUSTED'])
@@ -306,7 +322,7 @@ def gemini_generate_with_retry(client, prompt, model=None, temperature=0.5, resp
         _BROKEN_MODELS_THIS_RUN.add(use_model)
         # 模型降級：重置到起始 key，給新模型乾淨的機會
         if use_model != model_chain[-1]:
-            print(f"  ⬇️ {use_model} 全數 503，降級至下一個模型（並標記本輪略過）", flush=True)
+            print(f"  ⬇️ {use_model} 失敗，降級至下一個模型（並標記本輪略過）", flush=True)
             client = start_client
             current_key_name = start_key_name
             time.sleep(3)

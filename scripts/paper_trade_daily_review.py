@@ -72,7 +72,8 @@ KEY_CHAIN = [
     os.environ.get('GOOGLE_API_KEY'),
 ]
 KEY_CHAIN = [k for k in KEY_CHAIN if k]
-MODEL_CHAIN = ['gemini-3.1-flash-lite-preview', 'gemini-2.5-flash']
+# v13.8.0：正式版優先（預覽版隨時可能下架）
+MODEL_CHAIN = ['gemini-3.1-flash-lite', 'gemini-3.1-flash-lite-preview', 'gemini-2.5-flash']
 
 print(f"[{now.strftime('%Y-%m-%d %H:%M:%S')}] Paper Trade Daily Review starting...", flush=True)
 
