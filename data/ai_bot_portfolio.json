@@ -2510,47 +2510,45 @@
     "day_crash_exit_pct_individual": -5.0,
     "daily_individual_entry_limit": 3
   },
-  "engine_updated_at": "2026-12-11 10:06:33",
+  "engine_updated_at": "2026-12-11 10:15:06",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-11 10:06:33",
+    "timestamp": "2026-12-11 10:15:06",
     "summary": "無符合進場條件",
-    "reason_zh": "目前所有自選股都未通過 AI 進場門檻：defense_extreme_no_left_side ×10；AI 判讀為 Bearish（需為 Bullish） ×6；AI 判讀為 Neutral（需為 Bullish） ×3",
+    "reason_zh": "目前所有自選股都未通過 AI 進場門檻：AI 判讀為 Bearish（需為 Bullish） ×1；defense_extreme_no_left_side ×1",
     "exits": 0,
     "entries": 0,
     "reasons_breakdown": {
-      "conf_below_80": 1,
-      "verdict_Neutral": 3,
-      "verdict_Bearish": 6,
-      "defense_extreme_no_left_side": 10
+      "verdict_Bearish": 1,
+      "defense_extreme_no_left_side": 1
     },
     "pending_confirms_count": 0,
-    "evaluated_symbols": 10,
+    "evaluated_symbols": 1,
     "market_regime": "bear",
     "market_regime_zh": "空頭（跌破 20MA）",
-    "taiex": 38633.29,
-    "taiex_ma20": 39977.92,
-    "taiex_ma60": 44305.37,
+    "taiex": 36894.86,
+    "taiex_ma20": 39668.07,
+    "taiex_ma60": 44137.94,
     "dynamic_threshold": 80,
     "base_threshold": 80,
     "regime_winrate": null,
     "regime_sample_count": 2,
     "macro_risk": {
       "level": "defensive",
-      "score": 9,
+      "score": 8,
       "triggers": [
         "VIX 偏高 26.2（恐慌升溫）",
         "美 10 年期殖利率 4.93%（偏高）",
-        "USD/TWD 33.03（新台幣大幅貶值）",
-        "美股龍頭暴跌（NVDA/SOX 最差 -5.46%）"
+        "USD/TWD 33.08（新台幣大幅貶值）",
+        "加權指數重挫 -4.50%"
       ],
       "details": {
         "vix": 26.23,
         "us10y": 4.93,
-        "usd_twd": 33.03,
-        "nvda_change": -5.46,
+        "usd_twd": 33.08,
+        "nvda_change": NaN,
         "sox_change": -4.69,
-        "taiex_change": -0.88
+        "taiex_change": -4.5
       }
     },
     "macro_level_zh": "防禦（縮減部位）",
@@ -3842,17 +3840,18 @@
   "defense_mode": {
     "level": "extreme",
     "reasons": [
-      "美股龍頭崩盤 -5.46% (≤-4%)"
+      "美股龍頭崩盤 -4.69% (≤-4%)",
+      "TAIEX 當日 -4.50% (≤-3%)"
     ],
     "triggers": {
-      "nvda": -5.46,
+      "nvda": null,
       "sox": -4.69,
       "nasdaq": null,
-      "taiex": -0.88,
+      "taiex": -4.5,
       "vix": 26.23,
-      "usd_twd": 33.03,
-      "us_worst": -5.46
+      "usd_twd": 33.08,
+      "us_worst": -4.69
     },
-    "updated_at": "2026-12-11 10:06:33"
+    "updated_at": "2026-12-11 10:15:06"
   }
 }
