@@ -2482,12 +2482,8 @@
   },
   "pending_confirms": {
     "7765.TW": {
-      "count": 5,
-      "last_seen": "2026-12-11 11:20:40"
-    },
-    "1795.TW": {
-      "count": 1,
-      "last_seen": "2026-12-11 11:20:40"
+      "count": 4,
+      "last_seen": "2026-12-11 11:06:20"
     }
   },
   "settings": {
@@ -2519,49 +2515,47 @@
     "day_crash_exit_pct_individual": -5.0,
     "daily_individual_entry_limit": 3
   },
-  "engine_updated_at": "2026-12-11 11:20:40",
+  "engine_updated_at": "2026-12-11 11:22:38",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-11 11:20:40",
-    "summary": "等待第二次 Bullish 確認（1 檔）",
-    "reason_zh": "已偵測到 1 檔訊號，需再一次 Bullish 才會進場：1795.TW",
+    "timestamp": "2026-12-11 11:22:38",
+    "summary": "無符合進場條件",
+    "reason_zh": "目前所有自選股都未通過 AI 進場門檻：defense_extreme_no_left_side ×4；AI 判讀為 Bearish（需為 Bullish） ×2；AI 判讀為 Neutral（需為 Bullish） ×2",
     "exits": 0,
     "entries": 0,
     "reasons_breakdown": {
-      "verdict_Neutral": 6,
-      "verdict_Bearish": 8,
-      "conf_below_80": 1,
-      "pending_confirm": 1,
-      "defense_mode_extreme_美股龍頭崩盤 -4.69% (≤-4%),TAIEX 當日 -4.50% (≤-3%)": 1,
-      "defense_extreme_no_left_side": 17
+      "verdict_Bearish": 2,
+      "verdict_Neutral": 2,
+      "defense_extreme_no_left_side": 4
     },
-    "pending_confirms_count": 2,
-    "evaluated_symbols": 17,
+    "pending_confirms_count": 1,
+    "evaluated_symbols": 4,
     "market_regime": "bear",
     "market_regime_zh": "空頭（跌破 20MA）",
-    "taiex": 36894.86,
-    "taiex_ma20": 39668.07,
-    "taiex_ma60": 44137.94,
+    "taiex": 36963.27,
+    "taiex_ma20": 39431.74,
+    "taiex_ma60": 44017.34,
     "dynamic_threshold": 80,
     "base_threshold": 80,
     "regime_winrate": null,
     "regime_sample_count": 2,
     "macro_risk": {
       "level": "defensive",
-      "score": 8,
+      "score": 11,
       "triggers": [
         "VIX 偏高 26.2（恐慌升溫）",
         "美 10 年期殖利率 4.93%（偏高）",
         "USD/TWD 33.08（新台幣大幅貶值）",
-        "加權指數重挫 -4.50%"
+        "美股龍頭暴跌（NVDA/SOX 最差 -5.46%）",
+        "加權指數重挫 -4.93%"
       ],
       "details": {
         "vix": 26.23,
         "us10y": 4.93,
         "usd_twd": 33.08,
-        "nvda_change": NaN,
+        "nvda_change": -5.46,
         "sox_change": -4.69,
-        "taiex_change": -4.5
+        "taiex_change": -4.93
       }
     },
     "macro_level_zh": "防禦（縮減部位）",
@@ -3853,18 +3847,18 @@
   "defense_mode": {
     "level": "extreme",
     "reasons": [
-      "美股龍頭崩盤 -4.69% (≤-4%)",
-      "TAIEX 當日 -4.50% (≤-3%)"
+      "美股龍頭崩盤 -5.46% (≤-4%)",
+      "TAIEX 當日 -4.93% (≤-3%)"
     ],
     "triggers": {
-      "nvda": null,
+      "nvda": -5.46,
       "sox": -4.69,
       "nasdaq": null,
-      "taiex": -4.5,
+      "taiex": -4.93,
       "vix": 26.23,
       "usd_twd": 33.08,
-      "us_worst": -4.69
+      "us_worst": -5.46
     },
-    "updated_at": "2026-12-11 11:20:40"
+    "updated_at": "2026-12-11 11:22:38"
   }
 }
