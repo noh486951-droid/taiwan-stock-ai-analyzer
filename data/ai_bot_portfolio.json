@@ -1,84 +1,7 @@
 {
   "uid": "ai_scout_bot",
-  "cash": 990068.25,
-  "positions": {
-    "5258.TW": {
-      "shares": 2000,
-      "original_shares": 2000,
-      "entry_price": 47.8,
-      "entry_cost": 95736.0,
-      "original_entry_cost": 95736.0,
-      "entry_date": "2026-12-14",
-      "entry_time": "2026-12-14 12:50:25",
-      "entry_verdict": "Bullish",
-      "entry_confidence": 85,
-      "target_price": 52.0,
-      "stop_loss": 42.5,
-      "ai_original_stop": 42.5,
-      "stop_adjustment_note": "unchanged",
-      "expected_hold_days": 10,
-      "signal_strength": "strong",
-      "name": "CASTLES TECH CO LTD",
-      "entry_market_regime": "bear",
-      "entry_taiex": 37235.15,
-      "highest_price": 49.1,
-      "entry_atr": 2.14,
-      "trailing_stop": null,
-      "trailing_activated": false,
-      "max_profit_pct": 2.72,
-      "profit_locked": false,
-      "profit_lock_stop": null,
-      "scale_out_plan": [
-        {
-          "trigger_pct": 10.0,
-          "fraction": 0.3333333333333333,
-          "executed": false,
-          "executed_at": null,
-          "executed_price": null
-        },
-        {
-          "trigger_pct": 20.0,
-          "fraction": 0.3333333333333333,
-          "executed": false,
-          "executed_at": null,
-          "executed_price": null
-        }
-      ],
-      "realized_pnl_partial": 0.0,
-      "entry_side": "right",
-      "last_confidence": 70,
-      "ai_readings": [
-        {
-          "v": "Bearish",
-          "c": 70,
-          "fp": "f110d4ad3de5"
-        },
-        {
-          "v": "Bearish",
-          "c": 70,
-          "fp": "74e52298fe16"
-        },
-        {
-          "v": "Bearish",
-          "c": 70,
-          "fp": "560ac1a1679f"
-        },
-        {
-          "v": "Bearish",
-          "c": 70,
-          "fp": "058266acf2e4"
-        }
-      ],
-      "conf_low_count": 0,
-      "conf_flip_count": 4,
-      "reversal_votes": 4,
-      "rs_weak_count": 10,
-      "last_rs": {
-        "vs_taiex_pct": -2.68,
-        "label": "極弱"
-      }
-    }
-  },
+  "cash": 1080665.25,
+  "positions": {},
   "history": [
     {
       "sym": "00919.TW",
@@ -2496,12 +2419,40 @@
       "max_profit_pct": 0,
       "profit_locked": false,
       "profit_lock_stop_at_exit": null
+    },
+    {
+      "sym": "5258.TW",
+      "name": "CASTLES TECH CO LTD",
+      "shares": 2000,
+      "entry_price": 47.8,
+      "entry_date": "2026-12-14",
+      "exit_price": 45.5,
+      "exit_date": "2026-12-16",
+      "exit_time": "2026-12-16 09:05:58",
+      "exit_reason": "day_crash",
+      "pnl": -5139.0,
+      "pnl_pct": -5.37,
+      "hold_days": 2,
+      "entry_confidence": 85,
+      "entry_verdict": "Bullish",
+      "signal_strength": "strong",
+      "mode": "fixed",
+      "adjustments_count": 0,
+      "entry_side": "right",
+      "entry_market_regime": "bear",
+      "exit_market_regime": "bear",
+      "highest_price": 49.1,
+      "trailing_stop_at_exit": null,
+      "trailing_activated": false,
+      "max_profit_pct": 2.72,
+      "profit_locked": false,
+      "profit_lock_stop_at_exit": null
     }
   ],
   "stats": {
-    "total_trades": 88,
+    "total_trades": 89,
     "win_trades": 45,
-    "total_pnl": 85804.25
+    "total_pnl": 80665.25
   },
   "cooldowns": {
     "00919.TW": "2026-06-15",
@@ -2555,22 +2506,10 @@
     "1326.TW": "2026-10-15",
     "1605.TW": "2026-10-20",
     "2313.TW": "2026-10-20",
-    "2885.TW": "2026-10-26"
+    "2885.TW": "2026-10-26",
+    "5258.TW": "2026-12-23"
   },
-  "pending_confirms": {
-    "1795.TW": {
-      "count": 18,
-      "last_seen": "2026-12-15 13:35:44"
-    },
-    "2359.TW": {
-      "count": 16,
-      "last_seen": "2026-12-15 13:35:44"
-    },
-    "6743.TW": {
-      "count": 1,
-      "last_seen": "2026-12-15 13:35:44"
-    }
-  },
+  "pending_confirms": {},
   "settings": {
     "initial_capital": 1000000,
     "max_positions": 10,
@@ -2600,42 +2539,47 @@
     "day_crash_exit_pct_individual": -5.0,
     "daily_individual_entry_limit": 3
   },
-  "engine_updated_at": "2026-12-15 15:40:49",
+  "engine_updated_at": "2026-12-16 09:05:58",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-15 15:40:49",
-    "summary": "等待第二次 Bullish 確認（1 檔）",
-    "reason_zh": "已偵測到 1 檔訊號，需再一次 Bullish 才會進場：6743.TW",
-    "exits": 0,
+    "timestamp": "2026-12-16 09:05:58",
+    "summary": "出場 1 檔",
+    "reason_zh": "AI 已執行出場 1 檔",
+    "exits": 1,
     "entries": 0,
-    "reasons_breakdown": {},
-    "pending_confirms_count": 3,
-    "evaluated_symbols": 0,
+    "reasons_breakdown": {
+      "verdict_Neutral": 4,
+      "verdict_Bearish": 6,
+      "conf_below_80": 1,
+      "left_not_in_pool": 11
+    },
+    "pending_confirms_count": 0,
+    "evaluated_symbols": 11,
     "market_regime": "bear",
     "market_regime_zh": "空頭（跌破 20MA）",
-    "taiex": 36102.06,
-    "taiex_ma20": 39024.2,
-    "taiex_ma60": 43710.79,
+    "taiex": 37028.17,
+    "taiex_ma20": 39223.7,
+    "taiex_ma60": 43867.62,
     "dynamic_threshold": 80,
     "base_threshold": 80,
     "regime_winrate": null,
-    "regime_sample_count": 2,
+    "regime_sample_count": 3,
     "macro_risk": {
       "level": "elevated",
       "score": 7,
       "triggers": [
-        "美 10 年期殖利率 4.86%（偏高）",
-        "USD/TWD 33.09（新台幣大幅貶值）",
-        "美股龍頭走弱（NVDA/SOX 最差 -3.07%）",
-        "加權指數重挫 -2.50%"
+        "VIX 偏高 25.4（恐慌升溫）",
+        "美 10 年期殖利率 4.84%（偏高）",
+        "USD/TWD 33.10（新台幣大幅貶值）",
+        "美股龍頭走弱（NVDA/SOX 最差 -3.56%）"
       ],
       "details": {
-        "vix": 24.61,
-        "us10y": 4.86,
-        "usd_twd": 33.09,
-        "nvda_change": -3.07,
-        "sox_change": -3.07,
-        "taiex_change": -2.5
+        "vix": 25.4,
+        "us10y": 4.84,
+        "usd_twd": 33.1,
+        "nvda_change": -3.56,
+        "sox_change": -0.52,
+        "taiex_change": 0.58
       }
     },
     "macro_level_zh": "警戒（門檻加嚴）",
@@ -3942,25 +3886,35 @@
       "total_trades": 88,
       "wins": 45,
       "win_rate": 51.1
+    },
+    {
+      "date": "2026-12-16",
+      "total_assets": 1080665.0,
+      "cash": 1080665.0,
+      "positions_value": 0,
+      "positions_count": 0,
+      "total_trades": 89,
+      "wins": 45,
+      "win_rate": 50.6
     }
   ],
   "defense_mode": {
-    "level": "defensive",
+    "level": "normal",
     "reasons": [
-      "美股隔夜走弱 -3.07% (≤-2%)",
-      "VIX 偏高 24.6 (≥22)",
-      "TAIEX 跌幅 -2.50% (≤-1.5%)",
-      "新台幣急貶 USD/TWD 33.09"
+      "美股隔夜走弱 -3.56% (≤-2%)",
+      "VIX 偏高 25.4 (≥22)",
+      "新台幣急貶 USD/TWD 33.10",
+      "台股偏強：TAIEX +0.58% 未跟跌，defensive→normal"
     ],
     "triggers": {
-      "nvda": -3.07,
-      "sox": -3.07,
+      "nvda": -3.56,
+      "sox": -0.52,
       "nasdaq": null,
-      "taiex": -2.5,
-      "vix": 24.61,
-      "usd_twd": 33.09,
-      "us_worst": -3.07
+      "taiex": 0.58,
+      "vix": 25.4,
+      "usd_twd": 33.1,
+      "us_worst": -3.56
     },
-    "updated_at": "2026-12-15 15:40:49"
+    "updated_at": "2026-12-16 09:05:58"
   }
 }
