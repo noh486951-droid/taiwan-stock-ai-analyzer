@@ -2539,20 +2539,22 @@
     "day_crash_exit_pct_individual": -5.0,
     "daily_individual_entry_limit": 3
   },
-  "engine_updated_at": "2026-12-16 10:14:44",
+  "engine_updated_at": "2026-12-16 10:20:44",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-16 10:14:44",
+    "timestamp": "2026-12-16 10:20:44",
     "summary": "無符合進場條件",
-    "reason_zh": "目前所有自選股都未通過 AI 進場門檻：AI 判讀為 Bearish（需為 Bullish） ×2；defense_extreme_no_left_side ×2",
+    "reason_zh": "目前所有自選股都未通過 AI 進場門檻：defense_extreme_no_left_side ×17；AI 判讀為 Bearish（需為 Bullish） ×12；AI 判讀為 Neutral（需為 Bullish） ×4",
     "exits": 0,
     "entries": 0,
     "reasons_breakdown": {
-      "verdict_Bearish": 2,
-      "defense_extreme_no_left_side": 2
+      "verdict_Bearish": 12,
+      "verdict_Neutral": 4,
+      "conf_below_80": 1,
+      "defense_extreme_no_left_side": 17
     },
     "pending_confirms_count": 0,
-    "evaluated_symbols": 2,
+    "evaluated_symbols": 17,
     "market_regime": "bear",
     "market_regime_zh": "空頭（跌破 20MA）",
     "taiex": 34882.17,
@@ -3910,6 +3912,6 @@
       "usd_twd": 33.14,
       "us_worst": -0.52
     },
-    "updated_at": "2026-12-16 10:14:44"
+    "updated_at": "2026-12-16 10:20:44"
   }
 }
