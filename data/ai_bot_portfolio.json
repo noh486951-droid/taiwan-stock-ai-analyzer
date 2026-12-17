@@ -2517,6 +2517,10 @@
     "2376.TW": {
       "count": 4,
       "last_seen": "2026-12-17 11:05:59"
+    },
+    "2317.TW": {
+      "count": 1,
+      "last_seen": "2026-12-17 11:15:34"
     }
   },
   "settings": {
@@ -2548,30 +2552,26 @@
     "day_crash_exit_pct_individual": -5.0,
     "daily_individual_entry_limit": 3
   },
-  "engine_updated_at": "2026-12-17 11:05:59",
+  "engine_updated_at": "2026-12-17 11:15:34",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-17 11:05:59",
-    "summary": "無符合進場條件",
-    "reason_zh": "目前所有自選股都未通過 AI 進場門檻：left_not_in_pool ×16；AI 判讀為 Neutral（需為 Bullish） ×7；AI 判讀為 Bearish（需為 Bullish） ×4",
+    "timestamp": "2026-12-17 11:15:34",
+    "summary": "等待第二次 Bullish 確認（1 檔）",
+    "reason_zh": "已偵測到 1 檔訊號，需再一次 Bullish 才會進場：2317.TW",
     "exits": 0,
     "entries": 0,
     "reasons_breakdown": {
-      "verdict_Neutral": 7,
-      "verdict_Bearish": 4,
-      "conf_below_80": 4,
-      "ma5_extended_9.6_over_5.0": 1,
-      "ma5_extended_16.0_over_5.0": 1,
-      "left_not_in_pool": 16,
-      "left_not_near_ma60_89.1": 1
+      "pending_confirm": 1,
+      "verdict_Neutral": 3,
+      "left_not_in_pool": 4
     },
-    "pending_confirms_count": 2,
-    "evaluated_symbols": 17,
+    "pending_confirms_count": 3,
+    "evaluated_symbols": 4,
     "market_regime": "bear",
     "market_regime_zh": "空頭（跌破 20MA）",
-    "taiex": 38245.31,
-    "taiex_ma20": 38926.72,
-    "taiex_ma60": 43584.07,
+    "taiex": 38105.16,
+    "taiex_ma20": 38841.69,
+    "taiex_ma60": 43424.7,
     "dynamic_threshold": 80,
     "base_threshold": 80,
     "regime_winrate": null,
@@ -2587,9 +2587,9 @@
         "vix": 23.77,
         "us10y": 4.89,
         "usd_twd": 33.06,
-        "nvda_change": NaN,
+        "nvda_change": 3.41,
         "sox_change": 5.99,
-        "taiex_change": 5.94
+        "taiex_change": 3.36
       }
     },
     "macro_level_zh": "正常",
@@ -3923,17 +3923,17 @@
     "reasons": [
       "VIX 偏高 23.8 (≥22)",
       "新台幣急貶 USD/TWD 33.06",
-      "⚡台股脫鉤：TAIEX 當日 +5.94% 無視美股隔夜，防禦 defensive→normal"
+      "⚡台股脫鉤：TAIEX 當日 +3.36% 無視美股隔夜，防禦 defensive→normal"
     ],
     "triggers": {
-      "nvda": null,
+      "nvda": 3.41,
       "sox": 5.99,
       "nasdaq": null,
-      "taiex": 5.94,
+      "taiex": 3.36,
       "vix": 23.77,
       "usd_twd": 33.06,
-      "us_worst": 5.99
+      "us_worst": 3.41
     },
-    "updated_at": "2026-12-17 11:05:59"
+    "updated_at": "2026-12-17 11:15:34"
   }
 }
