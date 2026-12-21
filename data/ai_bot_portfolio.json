@@ -2513,6 +2513,10 @@
     "6614.TW": {
       "count": 13,
       "last_seen": "2026-12-21 13:21:14"
+    },
+    "0050.TW": {
+      "count": 1,
+      "last_seen": "2026-12-21 13:35:25"
     }
   },
   "settings": {
@@ -2544,24 +2548,24 @@
     "day_crash_exit_pct_individual": -5.0,
     "daily_individual_entry_limit": 3
   },
-  "engine_updated_at": "2026-12-21 13:21:14",
+  "engine_updated_at": "2026-12-21 13:35:25",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-21 13:21:14",
-    "summary": "無符合進場條件",
-    "reason_zh": "目前所有自選股都未通過 AI 進場門檻：left_not_in_pool ×6；AI 判讀為 Neutral（需為 Bullish） ×4；信心度低於門檻（80） ×3",
+    "timestamp": "2026-12-21 13:35:25",
+    "summary": "等待第二次 Bullish 確認（1 檔）",
+    "reason_zh": "已偵測到 1 檔訊號，需再一次 Bullish 才會進場：0050.TW",
     "exits": 0,
     "entries": 0,
     "reasons_breakdown": {
-      "conf_below_80": 3,
+      "pending_confirm": 1,
       "verdict_Neutral": 4,
-      "conf_85_below_90": 1,
-      "left_not_in_pool": 6,
-      "left_not_near_ma60_-5.9": 1,
-      "left_not_near_ma60_90.8": 1
+      "conf_below_80": 3,
+      "verdict_Bearish": 1,
+      "left_not_in_pool": 8,
+      "left_not_near_ma60_-6.9": 1
     },
-    "pending_confirms_count": 1,
-    "evaluated_symbols": 8,
+    "pending_confirms_count": 2,
+    "evaluated_symbols": 9,
     "market_regime": "range",
     "market_regime_zh": "盤整",
     "taiex": 39222.56,
@@ -3948,6 +3952,6 @@
       "usd_twd": 33.06,
       "us_worst": 0.14
     },
-    "updated_at": "2026-12-21 13:21:14"
+    "updated_at": "2026-12-21 13:35:25"
   }
 }
