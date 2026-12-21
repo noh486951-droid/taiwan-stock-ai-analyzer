@@ -2539,46 +2539,40 @@
     "day_crash_exit_pct_individual": -5.0,
     "daily_individual_entry_limit": 3
   },
-  "engine_updated_at": "2026-12-21 09:50:22",
+  "engine_updated_at": "2026-12-21 10:01:55",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-21 09:50:22",
-    "summary": "無符合進場條件",
-    "reason_zh": "目前所有自選股都未通過 AI 進場門檻：left_not_in_pool ×9；AI 判讀為 Neutral（需為 Bullish） ×5；AI 判讀為 Bearish（需為 Bullish） ×3",
+    "timestamp": "2026-12-21 10:01:55",
+    "summary": "自選股清單為空",
+    "reason_zh": "沒有自選股可供 AI 掃描，請先加入自選股。",
     "exits": 0,
     "entries": 0,
-    "reasons_breakdown": {
-      "conf_below_80": 2,
-      "verdict_Neutral": 5,
-      "verdict_Bearish": 3,
-      "left_not_in_pool": 9,
-      "left_not_near_ma60_-7.4": 1
-    },
+    "reasons_breakdown": {},
     "pending_confirms_count": 0,
-    "evaluated_symbols": 10,
-    "market_regime": "bear",
-    "market_regime_zh": "空頭（跌破 20MA）",
-    "taiex": 38437.38,
-    "taiex_ma20": 38970.0,
-    "taiex_ma60": 43281.68,
-    "dynamic_threshold": 80,
+    "evaluated_symbols": 0,
+    "market_regime": "range",
+    "market_regime_zh": "盤整",
+    "taiex": 38939.67,
+    "taiex_ma20": 39076.39,
+    "taiex_ma60": 43135.36,
+    "dynamic_threshold": 85,
     "base_threshold": 80,
-    "regime_winrate": null,
-    "regime_sample_count": 3,
+    "regime_winrate": 0.286,
+    "regime_sample_count": 14,
     "macro_risk": {
       "level": "normal",
       "score": 4,
       "triggers": [
         "美 10 年期殖利率 4.98%（偏高）",
-        "USD/TWD 33.10（新台幣大幅貶值）"
+        "USD/TWD 33.05（新台幣大幅貶值）"
       ],
       "details": {
         "vix": 17.39,
         "us10y": 4.98,
-        "usd_twd": 33.1,
+        "usd_twd": 33.05,
         "nvda_change": 2.5,
         "sox_change": 0.14,
-        "taiex_change": 0.44
+        "taiex_change": 1.31
       }
     },
     "macro_level_zh": "正常",
@@ -3930,18 +3924,18 @@
   "defense_mode": {
     "level": "normal",
     "reasons": [
-      "新台幣急貶 USD/TWD 33.10",
-      "台股偏強：TAIEX +0.44% 未跟跌，defensive→normal"
+      "新台幣急貶 USD/TWD 33.05",
+      "⚡台股脫鉤：TAIEX 當日 +1.31% 無視美股隔夜，防禦 defensive→normal"
     ],
     "triggers": {
       "nvda": 2.5,
       "sox": 0.14,
       "nasdaq": null,
-      "taiex": 0.44,
+      "taiex": 1.31,
       "vix": 17.39,
-      "usd_twd": 33.1,
+      "usd_twd": 33.05,
       "us_worst": 0.14
     },
-    "updated_at": "2026-12-21 09:50:22"
+    "updated_at": "2026-12-21 10:01:55"
   }
 }
