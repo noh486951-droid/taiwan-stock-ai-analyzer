@@ -46,13 +46,8 @@
       ],
       "realized_pnl_partial": 0.0,
       "entry_side": "right",
-      "last_confidence": 85,
+      "last_confidence": 80,
       "ai_readings": [
-        {
-          "v": "Bullish",
-          "c": 80,
-          "fp": "11d070f43211"
-        },
         {
           "v": "Bullish",
           "c": 85,
@@ -67,6 +62,11 @@
           "v": "Bullish",
           "c": 85,
           "fp": "55ce12be2ffd"
+        },
+        {
+          "v": "Bullish",
+          "c": 80,
+          "fp": "04bb0dfdaecd"
         }
       ],
       "conf_low_count": 0,
@@ -74,7 +74,7 @@
       "reversal_votes": 0,
       "rs_weak_count": 0,
       "last_rs": {
-        "vs_taiex_pct": 2.65,
+        "vs_taiex_pct": 2.96,
         "label": "強勢"
       }
     }
@@ -2588,16 +2588,20 @@
   },
   "pending_confirms": {
     "3706.TW": {
-      "count": 18,
-      "last_seen": "2026-12-22 13:20:49"
+      "count": 19,
+      "last_seen": "2026-12-22 13:36:06"
     },
     "3036.TW": {
-      "count": 9,
-      "last_seen": "2026-12-22 13:20:49"
+      "count": 10,
+      "last_seen": "2026-12-22 13:36:06"
     },
     "2535.TW": {
-      "count": 2,
-      "last_seen": "2026-12-22 13:20:49"
+      "count": 3,
+      "last_seen": "2026-12-22 13:36:06"
+    },
+    "2382.TW": {
+      "count": 1,
+      "last_seen": "2026-12-22 13:36:06"
     }
   },
   "settings": {
@@ -2629,23 +2633,24 @@
     "day_crash_exit_pct_individual": -5.0,
     "daily_individual_entry_limit": 3
   },
-  "engine_updated_at": "2026-12-22 13:20:49",
+  "engine_updated_at": "2026-12-22 13:36:06",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-22 13:20:49",
-    "summary": "無符合進場條件",
-    "reason_zh": "目前所有自選股都未通過 AI 進場門檻：left_not_in_pool ×16；AI 判讀為 Neutral（需為 Bullish） ×5；AI 判讀為 Bearish（需為 Bullish） ×5",
+    "timestamp": "2026-12-22 13:36:06",
+    "summary": "等待第二次 Bullish 確認（1 檔）",
+    "reason_zh": "已偵測到 1 檔訊號，需再一次 Bullish 才會進場：2382.TW",
     "exits": 0,
     "entries": 0,
     "reasons_breakdown": {
-      "conf_below_80": 4,
-      "verdict_Neutral": 5,
-      "verdict_Bearish": 5,
+      "verdict_Neutral": 8,
+      "pending_confirm": 1,
+      "verdict_Bearish": 4,
       "defense_mode_defensive_新台幣急貶 USD/TWD 33.08": 2,
+      "conf_below_80": 1,
       "already_held": 2,
       "left_not_in_pool": 16
     },
-    "pending_confirms_count": 3,
+    "pending_confirms_count": 4,
     "evaluated_symbols": 17,
     "market_regime": "range",
     "market_regime_zh": "盤整",
@@ -4042,6 +4047,6 @@
       "usd_twd": 33.08,
       "us_worst": -0.67
     },
-    "updated_at": "2026-12-22 13:20:49"
+    "updated_at": "2026-12-22 13:36:06"
   }
 }
