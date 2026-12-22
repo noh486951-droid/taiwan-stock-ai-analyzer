@@ -46,7 +46,7 @@
       ],
       "realized_pnl_partial": 0.0,
       "entry_side": "right",
-      "last_confidence": 80,
+      "last_confidence": 85,
       "ai_readings": [
         {
           "v": "Bullish",
@@ -57,6 +57,11 @@
           "v": "Bullish",
           "c": 80,
           "fp": "a578a37eae7e"
+        },
+        {
+          "v": "Bullish",
+          "c": 85,
+          "fp": "22b83f875e1a"
         }
       ],
       "conf_low_count": 0,
@@ -64,7 +69,7 @@
       "reversal_votes": 0,
       "rs_weak_count": 0,
       "last_rs": {
-        "vs_taiex_pct": 1.31,
+        "vs_taiex_pct": 1.89,
         "label": "跟漲"
       }
     }
@@ -2578,16 +2583,20 @@
   },
   "pending_confirms": {
     "2535.TW": {
-      "count": 11,
-      "last_seen": "2026-12-22 11:35:27"
+      "count": 12,
+      "last_seen": "2026-12-22 11:50:29"
     },
     "3706.TW": {
-      "count": 11,
-      "last_seen": "2026-12-22 11:35:27"
+      "count": 12,
+      "last_seen": "2026-12-22 11:50:29"
     },
     "3036.TW": {
-      "count": 2,
-      "last_seen": "2026-12-22 11:35:27"
+      "count": 3,
+      "last_seen": "2026-12-22 11:50:29"
+    },
+    "2891.TW": {
+      "count": 1,
+      "last_seen": "2026-12-22 11:50:29"
     }
   },
   "settings": {
@@ -2619,24 +2628,25 @@
     "day_crash_exit_pct_individual": -5.0,
     "daily_individual_entry_limit": 3
   },
-  "engine_updated_at": "2026-12-22 11:35:27",
+  "engine_updated_at": "2026-12-22 11:50:29",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-22 11:35:27",
-    "summary": "無符合進場條件",
-    "reason_zh": "目前所有自選股都未通過 AI 進場門檻：left_not_in_pool ×16；AI 判讀為 Neutral（需為 Bullish） ×6；信心度低於門檻（80） ×4",
+    "timestamp": "2026-12-22 11:50:29",
+    "summary": "等待第二次 Bullish 確認（1 檔）",
+    "reason_zh": "已偵測到 1 檔訊號，需再一次 Bullish 才會進場：2891.TW",
     "exits": 0,
     "entries": 0,
     "reasons_breakdown": {
-      "conf_below_80": 4,
+      "pending_confirm": 1,
       "verdict_Neutral": 6,
+      "conf_below_80": 3,
       "verdict_Bearish": 4,
-      "ma5_extended_8.4_over_5.0": 1,
-      "ma5_extended_6.0_over_5.0": 1,
+      "ma5_extended_8.3_over_5.0": 1,
+      "conf_80_below_85": 1,
       "already_held": 2,
       "left_not_in_pool": 16
     },
-    "pending_confirms_count": 3,
+    "pending_confirms_count": 4,
     "evaluated_symbols": 17,
     "market_regime": "bear",
     "market_regime_zh": "空頭（跌破 20MA）",
@@ -4010,9 +4020,9 @@
     },
     {
       "date": "2026-12-22",
-      "total_assets": 1080016.0,
+      "total_assets": 1080199.0,
       "cash": 1010659.0,
-      "positions_value": 69357.0,
+      "positions_value": 69540.0,
       "positions_count": 1,
       "total_trades": 89,
       "wins": 45,
@@ -4034,6 +4044,6 @@
       "usd_twd": 33.01,
       "us_worst": -0.67
     },
-    "updated_at": "2026-12-22 11:35:27"
+    "updated_at": "2026-12-22 11:50:29"
   }
 }
