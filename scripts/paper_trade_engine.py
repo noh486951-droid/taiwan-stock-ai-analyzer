@@ -1451,6 +1451,12 @@ def _open_position(sym, snap, portfolio, settings, entry_side='right'):
     # v12.2：左側交易倉位減半（風險高，賭小一點）
     if entry_side == 'left':
         budget *= settings.get('left_side_size_factor', 0.5)
+    # v13.9.0：盤整盤部位減半。2026-12 時多頭盤勝率 56.9%（72 筆）vs 盤整盤 28.6%（14 筆），
+    #   z=1.94（接近顯著）且自 9 月起方向一致 —— 目前唯一有數據支持的調整。
+    #   用減碼而非禁止進場：盤整樣本仍少，保留繼續累積資料的機會。
+    regime_now = (get_market_regime() or {}).get('regime')
+    range_factor = settings.get('range_size_factor', 0.5) if regime_now == 'range' else 1.0
+    budget *= range_factor
     # v11.4: 支援零股 — 高價股（台積電、大立光…）用 1 股為單位
     # 優先湊整張；湊不到整張就改買零股（至少 1 股）
     lot_shares = int(budget / price / 1000) * 1000
@@ -1524,6 +1530,7 @@ def _open_position(sym, snap, portfolio, settings, entry_side='right'):
         'name': snap['data'].get('name'),
         # v11.5：盤勢標籤（出場後也保留在 trade record，供回測勝率分組）
         'entry_market_regime': get_market_regime().get('regime', 'unknown'),
+        'range_size_factor': range_factor,     # v13.9.0：盤整減碼比例（1.0 = 未減碼）
         'entry_taiex': get_market_regime().get('taiex'),
         # v11.6：ATR 移動停利欄位
         'highest_price': round(price, 2),
@@ -2261,6 +2268,7 @@ def _ai_bot_default_portfolio():
             'stale_exit_trading_days': 10,
             'daily_entry_limit': 5,               # AI 比較積極，5/天
             'daily_individual_entry_limit': 3,    # v13.3.0：個股 1→3（原值讓資金運用率卡在 3%）
+            'range_size_factor': 0.5,             # v13.9.0：盤整盤部位減半
             'auto_trade': True,                   # AI 帳戶預設開啟自動交易
             'enable_ai_review': True,
             'ai_curated_watchlist': True,         # ★ 重點旗標

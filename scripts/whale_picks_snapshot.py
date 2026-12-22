@@ -388,7 +388,9 @@ def _phase2_learn(samples):
 def _check_milestones_and_learn(history):
     samples = _collect_evaluated(history)
     n = len(samples)
-    fired = history.get('milestones_fired') or []
+    # v13.9.0：必須複製一份。原本直接拿 history 裡的同一個 list 物件來 append，
+    #   之後的「有沒有變化」比較是拿它跟自己比 → 永遠相等 → 第二個里程碑起永遠不存檔。
+    fired = list(history.get('milestones_fired') or [])
     print(f"  📊 學習樣本累積：{n} 筆（Phase2 門檻 {PHASE2_THRESHOLD} / Phase3 門檻 {PHASE3_THRESHOLD}）", flush=True)
 
     # Phase 2：每次 ≥50 都重算（持續更新權重報告），首次跨門檻推 Discord
@@ -405,9 +407,14 @@ def _check_milestones_and_learn(history):
 
     # Phase 3：達門檻只提醒一次（ML 建模需人工設計）
     if n >= PHASE3_THRESHOLD and 'phase3' not in fired:
-        _push_discord('🎓 鯨魚學習 Phase 3 條件達成',
-                      f'樣本已達 {n} 筆，足以訓練學習模型（邏輯回歸）。\n'
-                      f'請找 Claude 說「鯨魚 Phase 3」開始建模。')
+        # v13.9.0：附上有效週數與贏大盤比例 —— 同週股票同漲同跌，獨立樣本 ≈ 週數；
+        #   2026-12 時 144 筆只來自 15 週、贏大盤 47%，直接說「足以建模」會誤導
+        weeks = len({s.get('week') for s in samples if s.get('week')})
+        beat = sum(1 for s in samples if s.get('win')) / n * 100 if n else 0
+        caveat = ('有效週數仍少於 20，建模結果不可信，建議繼續累積。' if weeks < 20
+                  else '可找 Claude 說「鯨魚 Phase 3」評估是否建模。')
+        _push_discord('🎓 鯨魚學習 Phase 3 樣本門檻達成',
+                      f'樣本 {n} 筆，有效週數 {weeks} 週，贏大盤比例 {beat:.0f}%。\n{caveat}')
         fired.append('phase3')
 
     if fired != (history.get('milestones_fired') or []):

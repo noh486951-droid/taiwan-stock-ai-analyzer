@@ -189,6 +189,19 @@ jobs:
         run: python scripts/ai_analyzer.py
         timeout-minutes: 15
 
+      # v13.9.0：AI 健康檢查 —— 11/6~12/9 AI 停擺 5 週沒有任何警報（引擎照跑，只是沒訊號）
+      #   always()：ai_analyzer 整個當掉也要檢查
+      - name: AI Health Check
+        if: ${{ always() && needs.pre_check.outputs.skip != 'true' }}
+        env:
+          PYTHONUNBUFFERED: "1"
+          NOTIFY_UID: ${{ secrets.NOTIFY_UID || '明芳' }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DISCORD_WEBHOOK_HEALTH: ${{ secrets.DISCORD_WEBHOOK_HEALTH }}
+        run: python scripts/ai_health_check.py
+        timeout-minutes: 2
+        continue-on-error: true
+
       # v11.12 #1：把 AI 主播 morning_digest 推 Discord（每次 ai_analyzer 跑完後）
       - name: Push AI Morning Digest to Discord
         env:
@@ -288,6 +301,10 @@ jobs:
         if: contains(github.event.schedule, '7 10 ') || github.event_name == 'workflow_dispatch'
         env:
           PYTHONUNBUFFERED: "1"
+          # v13.9.0：原本沒設 → 里程碑通知（Phase 2/3）從來沒送出過
+          NOTIFY_UID: ${{ secrets.NOTIFY_UID || '明芳' }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DISCORD_WEBHOOK_SUMMARY: ${{ secrets.DISCORD_WEBHOOK_SUMMARY }}
         run: python scripts/whale_picks_snapshot.py
         timeout-minutes: 2
         continue-on-error: true

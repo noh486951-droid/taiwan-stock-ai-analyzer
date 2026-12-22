@@ -117,3 +117,29 @@ class TestPhase2Analysis:
         samples = [{'mega_delta': float(i), 'ret': 1.0, 'win': i % 2 == 0} for i in range(30)]
         payload, _ = snapshot._phase2_learn(samples)
         assert payload['sample_size'] == 30
+
+
+class TestMilestonePersistence:
+    """v13.9.0 迴歸：第二個里程碑起永遠不存檔（append 到同一個 list 物件後跟自己比較）"""
+
+    def test_phase3_觸發後會存檔_下次不再推(self, snapshot, tmp_path, monkeypatch, _no_discord):
+        import json
+        monkeypatch.chdir(tmp_path)
+        (tmp_path / 'data').mkdir()
+        h = _history(snapshot.PHASE3_THRESHOLD)
+        h['milestones_fired'] = ['phase2']
+        snapshot._check_milestones_and_learn(h)
+        saved = json.load(open(tmp_path / snapshot.HISTORY_PATH, encoding='utf-8'))
+        assert saved['milestones_fired'] == ['phase2', 'phase3'], '必須寫進檔案'
+        _no_discord.clear()
+        snapshot._check_milestones_and_learn(saved)
+        assert not any('Phase 3' in t for t, _ in _no_discord), '已觸發過不可再推'
+
+    def test_phase3_通知附上有效週數與警語(self, snapshot, tmp_path, monkeypatch, _no_discord):
+        monkeypatch.chdir(tmp_path)
+        (tmp_path / 'data').mkdir()
+        h = _history(snapshot.PHASE3_THRESHOLD)
+        h['milestones_fired'] = ['phase2']
+        snapshot._check_milestones_and_learn(h)
+        msg = next(m for t, m in _no_discord if 'Phase 3' in t)
+        assert '有效週數' in msg and '贏大盤' in msg
