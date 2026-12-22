@@ -2510,21 +2510,21 @@
     "5258.TW": "2026-12-23"
   },
   "pending_confirms": {
-    "2317.TW": {
-      "count": 2,
-      "last_seen": "2026-12-22 09:22:56"
-    },
     "2535.TW": {
-      "count": 2,
-      "last_seen": "2026-12-22 09:22:56"
+      "count": 3,
+      "last_seen": "2026-12-22 09:36:10"
     },
     "3706.TW": {
-      "count": 2,
-      "last_seen": "2026-12-22 09:22:56"
+      "count": 3,
+      "last_seen": "2026-12-22 09:36:10"
     },
-    "2618.TW": {
-      "count": 2,
-      "last_seen": "2026-12-22 09:22:56"
+    "2382.TW": {
+      "count": 1,
+      "last_seen": "2026-12-22 09:36:10"
+    },
+    "3702.TW": {
+      "count": 1,
+      "last_seen": "2026-12-22 09:36:10"
     }
   },
   "settings": {
@@ -2556,18 +2556,20 @@
     "day_crash_exit_pct_individual": -5.0,
     "daily_individual_entry_limit": 3
   },
-  "engine_updated_at": "2026-12-22 09:22:56",
+  "engine_updated_at": "2026-12-22 09:36:10",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-22 09:22:56",
-    "summary": "無符合進場條件",
-    "reason_zh": "目前所有自選股都未通過 AI 進場門檻：left_not_in_pool ×10；AI 判讀為 Neutral（需為 Bullish） ×4；market_open_safety_30min ×4",
+    "timestamp": "2026-12-22 09:36:10",
+    "summary": "等待第二次 Bullish 確認（2 檔）",
+    "reason_zh": "已偵測到 2 檔訊號，需再一次 Bullish 才會進場：2382.TW, 3702.TW",
     "exits": 0,
     "entries": 0,
     "reasons_breakdown": {
       "verdict_Neutral": 4,
-      "conf_below_80": 2,
-      "market_open_safety_30min": 4,
+      "pending_confirm": 2,
+      "verdict_Bearish": 2,
+      "ma5_extended_6.2_over_3": 1,
+      "conf_80_below_85": 1,
       "left_not_in_pool": 10
     },
     "pending_confirms_count": 4,
@@ -3968,6 +3970,6 @@
       "usd_twd": 33.01,
       "us_worst": -0.67
     },
-    "updated_at": "2026-12-22 09:22:56"
+    "updated_at": "2026-12-22 09:36:10"
   }
 }
