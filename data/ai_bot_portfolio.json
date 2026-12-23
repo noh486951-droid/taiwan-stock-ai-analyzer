@@ -2630,28 +2630,22 @@
     "daily_individual_entry_limit": 3,
     "range_size_factor": 0.5
   },
-  "engine_updated_at": "2026-12-23 13:35:48",
+  "engine_updated_at": "2026-12-23 14:44:19",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-23 13:35:48",
-    "summary": "無符合進場條件",
-    "reason_zh": "目前所有自選股都未通過 AI 進場門檻：defense_extreme_no_left_side ×17；AI 判讀為 Neutral（需為 Bullish） ×8；AI 判讀為 Bearish（需為 Bullish） ×6",
+    "timestamp": "2026-12-23 14:44:19",
+    "summary": "自選股清單為空",
+    "reason_zh": "沒有自選股可供 AI 掃描，請先加入自選股。",
     "exits": 0,
     "entries": 0,
-    "reasons_breakdown": {
-      "verdict_Neutral": 8,
-      "conf_below_80": 1,
-      "verdict_Bearish": 6,
-      "defense_mode_extreme_美股龍頭崩盤 -4.57% (≤-4%),TAIEX 當日 -4.35% (≤-3%)": 2,
-      "defense_extreme_no_left_side": 17
-    },
+    "reasons_breakdown": {},
     "pending_confirms_count": 3,
-    "evaluated_symbols": 17,
+    "evaluated_symbols": 5,
     "market_regime": "bear",
     "market_regime_zh": "空頭（跌破 20MA）",
-    "taiex": 37803.34,
-    "taiex_ma20": 38989.49,
-    "taiex_ma60": 42978.43,
+    "taiex": 37271.13,
+    "taiex_ma20": 38962.88,
+    "taiex_ma60": 42969.56,
     "dynamic_threshold": 80,
     "base_threshold": 80,
     "regime_winrate": null,
@@ -2662,15 +2656,15 @@
       "triggers": [
         "美 10 年期殖利率 5.01%（資金成本壓力）",
         "USD/TWD 33.11（新台幣大幅貶值）",
-        "加權指數重挫 -4.35%"
+        "加權指數重挫 -5.69%"
       ],
       "details": {
-        "vix": 17.35,
+        "vix": 17.0,
         "us10y": 5.01,
         "usd_twd": 33.11,
         "nvda_change": NaN,
-        "sox_change": -4.57,
-        "taiex_change": -4.35
+        "sox_change": -0.67,
+        "taiex_change": -5.69
       }
     },
     "macro_level_zh": "防禦（縮減部位）",
@@ -4030,9 +4024,9 @@
     },
     {
       "date": "2026-12-23",
-      "total_assets": 1082578.0,
+      "total_assets": 1080565.0,
       "cash": 1010659.0,
-      "positions_value": 71919.0,
+      "positions_value": 69906.0,
       "positions_count": 1,
       "total_trades": 89,
       "wins": 45,
@@ -4042,18 +4036,17 @@
   "defense_mode": {
     "level": "extreme",
     "reasons": [
-      "美股龍頭崩盤 -4.57% (≤-4%)",
-      "TAIEX 當日 -4.35% (≤-3%)"
+      "TAIEX 當日 -5.69% (≤-3%)"
     ],
     "triggers": {
       "nvda": null,
-      "sox": -4.57,
+      "sox": -0.67,
       "nasdaq": null,
-      "taiex": -4.35,
-      "vix": 17.35,
+      "taiex": -5.69,
+      "vix": 17.0,
       "usd_twd": 33.11,
-      "us_worst": -4.57
+      "us_worst": -0.67
     },
-    "updated_at": "2026-12-23 13:35:48"
+    "updated_at": "2026-12-23 14:44:19"
   }
 }
