@@ -21,11 +21,11 @@
       "name": "WT MICROELECTRONICS CO LTD",
       "entry_market_regime": "bear",
       "entry_taiex": 38437.38,
-      "highest_price": 191.5,
+      "highest_price": 192.5,
       "entry_atr": 8.86,
       "trailing_stop": null,
       "trailing_activated": false,
-      "max_profit_pct": 0.26,
+      "max_profit_pct": 0.79,
       "profit_locked": false,
       "profit_lock_stop": null,
       "scale_out_plan": [
@@ -50,11 +50,6 @@
       "ai_readings": [
         {
           "v": "Bullish",
-          "c": 85,
-          "fp": "55ce12be2ffd"
-        },
-        {
-          "v": "Bullish",
           "c": 80,
           "fp": "04bb0dfdaecd"
         },
@@ -67,6 +62,11 @@
           "v": "Bullish",
           "c": 75,
           "fp": "1e66b7a3d767"
+        },
+        {
+          "v": "Bullish",
+          "c": 75,
+          "fp": "cdb73b734258"
         }
       ],
       "conf_low_count": 0,
@@ -74,7 +74,7 @@
       "reversal_votes": 0,
       "rs_weak_count": 0,
       "last_rs": {
-        "vs_taiex_pct": 2.25,
+        "vs_taiex_pct": 2.34,
         "label": "強勢"
       }
     }
@@ -2588,8 +2588,16 @@
   },
   "pending_confirms": {
     "3706.TW": {
-      "count": 2,
-      "last_seen": "2026-12-23 09:20:59"
+      "count": 3,
+      "last_seen": "2026-12-23 09:35:52"
+    },
+    "2344.TW": {
+      "count": 1,
+      "last_seen": "2026-12-23 09:35:52"
+    },
+    "2882.TW": {
+      "count": 1,
+      "last_seen": "2026-12-23 09:35:52"
     }
   },
   "settings": {
@@ -2622,23 +2630,24 @@
     "daily_individual_entry_limit": 3,
     "range_size_factor": 0.5
   },
-  "engine_updated_at": "2026-12-23 09:20:59",
+  "engine_updated_at": "2026-12-23 09:35:52",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-23 09:20:59",
-    "summary": "無符合進場條件",
-    "reason_zh": "目前所有自選股都未通過 AI 進場門檻：left_not_in_pool ×16；AI 判讀為 Neutral（需為 Bullish） ×7；AI 判讀為 Bearish（需為 Bullish） ×6",
+    "timestamp": "2026-12-23 09:35:52",
+    "summary": "等待第二次 Bullish 確認（2 檔）",
+    "reason_zh": "已偵測到 2 檔訊號，需再一次 Bullish 才會進場：2344.TW, 2882.TW",
     "exits": 0,
     "entries": 0,
     "reasons_breakdown": {
-      "verdict_Neutral": 7,
-      "verdict_Bearish": 6,
       "conf_below_80": 3,
-      "market_open_safety_30min": 1,
+      "verdict_Neutral": 6,
+      "verdict_Bearish": 5,
+      "pending_confirm": 2,
+      "conf_85_below_90": 1,
       "left_not_in_pool": 16,
-      "left_not_near_ma60_9.9": 1
+      "left_not_near_ma60_7.6": 1
     },
-    "pending_confirms_count": 1,
+    "pending_confirms_count": 3,
     "evaluated_symbols": 17,
     "market_regime": "range",
     "market_regime_zh": "盤整",
@@ -4023,9 +4032,9 @@
     },
     {
       "date": "2026-12-23",
-      "total_assets": 1080748.0,
+      "total_assets": 1081114.0,
       "cash": 1010659.0,
-      "positions_value": 70089.0,
+      "positions_value": 70455.0,
       "positions_count": 1,
       "total_trades": 89,
       "wins": 45,
@@ -4047,6 +4056,6 @@
       "usd_twd": 33.08,
       "us_worst": -4.6
     },
-    "updated_at": "2026-12-23 09:20:59"
+    "updated_at": "2026-12-23 09:35:52"
   }
 }
