@@ -21,11 +21,11 @@
       "name": "WT MICROELECTRONICS CO LTD",
       "entry_market_regime": "bear",
       "entry_taiex": 38437.38,
-      "highest_price": 196.0,
+      "highest_price": 198.0,
       "entry_atr": 8.86,
       "trailing_stop": null,
       "trailing_activated": false,
-      "max_profit_pct": 2.62,
+      "max_profit_pct": 3.66,
       "profit_locked": false,
       "profit_lock_stop": null,
       "scale_out_plan": [
@@ -46,13 +46,8 @@
       ],
       "realized_pnl_partial": 0.0,
       "entry_side": "right",
-      "last_confidence": 75,
+      "last_confidence": 78,
       "ai_readings": [
-        {
-          "v": "Bullish",
-          "c": 75,
-          "fp": "3949249e0ad3"
-        },
         {
           "v": "Neutral",
           "c": 60,
@@ -67,6 +62,11 @@
           "v": "Bullish",
           "c": 75,
           "fp": "992409a28995"
+        },
+        {
+          "v": "Bullish",
+          "c": 78,
+          "fp": "37e913a84126"
         }
       ],
       "conf_low_count": 0,
@@ -74,7 +74,7 @@
       "reversal_votes": 0,
       "rs_weak_count": 0,
       "last_rs": {
-        "vs_taiex_pct": 5.77,
+        "vs_taiex_pct": 6.9,
         "label": "強勢"
       }
     }
@@ -2592,12 +2592,16 @@
       "last_seen": "2026-12-23 11:50:28"
     },
     "3702.TW": {
-      "count": 7,
-      "last_seen": "2026-12-23 13:05:48"
+      "count": 8,
+      "last_seen": "2026-12-23 13:20:50"
     },
     "3706.TW": {
-      "count": 5,
-      "last_seen": "2026-12-23 13:05:48"
+      "count": 6,
+      "last_seen": "2026-12-23 13:20:50"
+    },
+    "2382.TW": {
+      "count": 1,
+      "last_seen": "2026-12-23 13:20:50"
     }
   },
   "settings": {
@@ -2630,22 +2634,22 @@
     "daily_individual_entry_limit": 3,
     "range_size_factor": 0.5
   },
-  "engine_updated_at": "2026-12-23 13:05:48",
+  "engine_updated_at": "2026-12-23 13:20:50",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-23 13:05:48",
-    "summary": "無符合進場條件",
-    "reason_zh": "目前所有自選股都未通過 AI 進場門檻：defense_extreme_no_left_side ×17；AI 判讀為 Neutral（需為 Bullish） ×7；AI 判讀為 Bearish（需為 Bullish） ×5",
+    "timestamp": "2026-12-23 13:20:50",
+    "summary": "等待第二次 Bullish 確認（1 檔）",
+    "reason_zh": "已偵測到 1 檔訊號，需再一次 Bullish 才會進場：2382.TW",
     "exits": 0,
     "entries": 0,
     "reasons_breakdown": {
-      "conf_below_80": 3,
       "verdict_Neutral": 7,
-      "verdict_Bearish": 5,
+      "pending_confirm": 1,
+      "verdict_Bearish": 7,
       "defense_mode_extreme_美股龍頭崩盤 -4.57% (≤-4%),TAIEX 當日 -4.35% (≤-3%)": 2,
       "defense_extreme_no_left_side": 17
     },
-    "pending_confirms_count": 3,
+    "pending_confirms_count": 4,
     "evaluated_symbols": 17,
     "market_regime": "bear",
     "market_regime_zh": "空頭（跌破 20MA）",
@@ -4030,9 +4034,9 @@
     },
     {
       "date": "2026-12-23",
-      "total_assets": 1082395.0,
+      "total_assets": 1083127.0,
       "cash": 1010659.0,
-      "positions_value": 71736.0,
+      "positions_value": 72468.0,
       "positions_count": 1,
       "total_trades": 89,
       "wins": 45,
@@ -4054,6 +4058,6 @@
       "usd_twd": 33.11,
       "us_worst": -4.57
     },
-    "updated_at": "2026-12-23 13:05:48"
+    "updated_at": "2026-12-23 13:20:50"
   }
 }
