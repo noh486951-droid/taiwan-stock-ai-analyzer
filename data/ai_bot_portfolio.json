@@ -46,13 +46,8 @@
       ],
       "realized_pnl_partial": 0.0,
       "entry_side": "right",
-      "last_confidence": 85,
+      "last_confidence": 75,
       "ai_readings": [
-        {
-          "v": "Bullish",
-          "c": 85,
-          "fp": "f4ce0d52177f"
-        },
         {
           "v": "Bullish",
           "c": 80,
@@ -67,6 +62,11 @@
           "v": "Bullish",
           "c": 85,
           "fp": "96530d6b9fed"
+        },
+        {
+          "v": "Bullish",
+          "c": 75,
+          "fp": "3949249e0ad3"
         }
       ],
       "conf_low_count": 0,
@@ -74,7 +74,7 @@
       "reversal_votes": 0,
       "rs_weak_count": 0,
       "last_rs": {
-        "vs_taiex_pct": 3.93,
+        "vs_taiex_pct": 3.56,
         "label": "強勢"
       }
     }
@@ -2592,12 +2592,12 @@
       "last_seen": "2026-12-23 11:50:28"
     },
     "3702.TW": {
-      "count": 3,
-      "last_seen": "2026-12-23 12:05:36"
+      "count": 4,
+      "last_seen": "2026-12-23 12:22:31"
     },
     "3706.TW": {
-      "count": 1,
-      "last_seen": "2026-12-23 12:05:36"
+      "count": 2,
+      "last_seen": "2026-12-23 12:22:31"
     }
   },
   "settings": {
@@ -2630,24 +2630,23 @@
     "daily_individual_entry_limit": 3,
     "range_size_factor": 0.5
   },
-  "engine_updated_at": "2026-12-23 12:05:36",
+  "engine_updated_at": "2026-12-23 12:22:31",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-23 12:05:36",
-    "summary": "等待第二次 Bullish 確認（1 檔）",
-    "reason_zh": "已偵測到 1 檔訊號，需再一次 Bullish 才會進場：3706.TW",
+    "timestamp": "2026-12-23 12:22:31",
+    "summary": "無符合進場條件",
+    "reason_zh": "目前所有自選股都未通過 AI 進場門檻：defense_extreme_no_left_side ×17；AI 判讀為 Bearish（需為 Bullish） ×9；信心度低於門檻（80） ×3",
     "exits": 0,
     "entries": 0,
     "reasons_breakdown": {
-      "verdict_Neutral": 6,
-      "conf_below_80": 2,
-      "verdict_Bearish": 5,
-      "defense_mode_extreme_美股龍頭崩盤 -4.57% (≤-4%),TAIEX 當日 -4.35% (≤-3%)": 1,
-      "pending_confirm": 1,
-      "defense_extreme_no_left_side": 15
+      "conf_below_80": 3,
+      "verdict_Neutral": 3,
+      "verdict_Bearish": 9,
+      "defense_mode_extreme_美股龍頭崩盤 -4.57% (≤-4%),TAIEX 當日 -4.35% (≤-3%)": 2,
+      "defense_extreme_no_left_side": 17
     },
     "pending_confirms_count": 3,
-    "evaluated_symbols": 15,
+    "evaluated_symbols": 17,
     "market_regime": "bear",
     "market_regime_zh": "空頭（跌破 20MA）",
     "taiex": 37803.34,
@@ -4055,6 +4054,6 @@
       "usd_twd": 33.11,
       "us_worst": -4.57
     },
-    "updated_at": "2026-12-23 12:05:36"
+    "updated_at": "2026-12-23 12:22:31"
   }
 }
