@@ -1,77 +1,234 @@
 {
-  "updated_at": "2026-12-23 22:15:25",
+  "updated_at": "2026-12-24 01:12:29",
   "giants": [
     {
       "name": "NVDA",
-      "price": NaN,
-      "change_pct": NaN,
-      "severity": null,
-      "date": "2026-12-22"
+      "price": 136.04,
+      "change_pct": -3.81,
+      "severity": "medium",
+      "date": "2026-12-23"
     },
     {
       "name": "AAPL",
-      "price": NaN,
-      "change_pct": NaN,
+      "price": 341.81,
+      "change_pct": -0.06,
       "severity": null,
-      "date": "2026-12-22"
+      "date": "2026-12-23"
     },
     {
       "name": "TSLA",
-      "price": NaN,
-      "change_pct": NaN,
+      "price": 391.6,
+      "change_pct": 0.02,
       "severity": null,
-      "date": "2026-12-22"
+      "date": "2026-12-23"
     },
     {
       "name": "AVGO",
-      "price": NaN,
-      "change_pct": NaN,
+      "price": 395.69,
+      "change_pct": -1.03,
       "severity": null,
-      "date": "2026-12-22"
+      "date": "2026-12-23"
     },
     {
       "name": "META",
-      "price": NaN,
-      "change_pct": NaN,
+      "price": 729.71,
+      "change_pct": 1.0,
       "severity": null,
-      "date": "2026-12-22"
+      "date": "2026-12-23"
     },
     {
       "name": "AMD",
-      "price": NaN,
-      "change_pct": NaN,
-      "severity": null,
-      "date": "2026-12-22"
+      "price": 474.81,
+      "change_pct": -5.97,
+      "severity": "high",
+      "date": "2026-12-23"
     },
     {
       "name": "MU",
-      "price": NaN,
-      "change_pct": NaN,
-      "severity": null,
-      "date": "2026-12-22"
+      "price": 765.27,
+      "change_pct": -4.34,
+      "severity": "medium",
+      "date": "2026-12-23"
     },
     {
       "name": "GOOGL",
-      "price": NaN,
-      "change_pct": NaN,
+      "price": 288.26,
+      "change_pct": -0.65,
       "severity": null,
-      "date": "2026-12-22"
+      "date": "2026-12-23"
     },
     {
       "name": "MSFT",
-      "price": NaN,
-      "change_pct": NaN,
+      "price": 457.79,
+      "change_pct": -0.21,
       "severity": null,
-      "date": "2026-12-22"
+      "date": "2026-12-23"
     },
     {
       "name": "SOX",
-      "price": 10125.62,
-      "change_pct": -0.67,
-      "severity": null,
-      "date": "2026-12-21"
+      "price": 9634.83,
+      "change_pct": -4.85,
+      "severity": "medium",
+      "date": "2026-12-23"
     }
   ],
-  "supply_chain_alerts": [],
-  "summary": "昨夜美股龍頭波動平穩，無顯著供應鏈訊號"
+  "supply_chain_alerts": [
+    {
+      "us": "AMD",
+      "us_change_pct": -5.97,
+      "us_direction": "重挫",
+      "severity": "high",
+      "tw_targets": [
+        {
+          "symbol": "2330.TW",
+          "name": "台積電",
+          "role": "代工",
+          "note": "MI300 / EPYC 代工"
+        },
+        {
+          "symbol": "3037.TW",
+          "name": "欣興",
+          "role": "PCB",
+          "note": "EPYC ABF 載板"
+        },
+        {
+          "symbol": "2382.TW",
+          "name": "廣達",
+          "role": "AI 伺服器",
+          "note": "MI300 ODM"
+        }
+      ],
+      "expected_impact": "⚠️ AMD 隔夜重挫 -5.97%，台股供應鏈開盤可能承壓"
+    },
+    {
+      "us": "SOX",
+      "us_change_pct": -4.85,
+      "us_direction": "重挫",
+      "severity": "medium",
+      "tw_targets": [
+        {
+          "symbol": "2330.TW",
+          "name": "台積電",
+          "role": "權值",
+          "note": "費半指數權重股"
+        },
+        {
+          "symbol": "2454.TW",
+          "name": "聯發科",
+          "role": "IC 設計",
+          "note": "全球前 5 大 fabless"
+        },
+        {
+          "symbol": "2303.TW",
+          "name": "聯電",
+          "role": "代工",
+          "note": "8 吋 / 28nm 主力"
+        },
+        {
+          "symbol": "3037.TW",
+          "name": "欣興",
+          "role": "PCB",
+          "note": "ABF 載板龍頭"
+        },
+        {
+          "symbol": "3008.TW",
+          "name": "大立光",
+          "role": "光學",
+          "note": "光學鏡頭"
+        },
+        {
+          "symbol": "2408.TW",
+          "name": "南亞科",
+          "role": "DRAM",
+          "note": "DRAM 廠商"
+        }
+      ],
+      "expected_impact": "⚠️ SOX 隔夜重挫 -4.85%，台股供應鏈開盤可能承壓"
+    },
+    {
+      "us": "MU",
+      "us_change_pct": -4.34,
+      "us_direction": "重挫",
+      "severity": "medium",
+      "tw_targets": [
+        {
+          "symbol": "2408.TW",
+          "name": "南亞科",
+          "role": "競爭",
+          "note": "DRAM 全球競爭"
+        },
+        {
+          "symbol": "3702.TW",
+          "name": "大聯大",
+          "role": "通路",
+          "note": "記憶體通路"
+        }
+      ],
+      "expected_impact": "⚠️ MU 隔夜重挫 -4.34%，台股供應鏈開盤可能承壓"
+    },
+    {
+      "us": "NVDA",
+      "us_change_pct": -3.81,
+      "us_direction": "重挫",
+      "severity": "medium",
+      "tw_targets": [
+        {
+          "symbol": "2330.TW",
+          "name": "台積電",
+          "role": "代工",
+          "note": "AI GPU 晶圓代工，最大營收貢獻"
+        },
+        {
+          "symbol": "2317.TW",
+          "name": "鴻海",
+          "role": "AI 伺服器",
+          "note": "GB200/HGX 主要組裝廠"
+        },
+        {
+          "symbol": "3017.TW",
+          "name": "奇鋐",
+          "role": "散熱",
+          "note": "GPU 板卡與機殼散熱方案"
+        },
+        {
+          "symbol": "3653.TW",
+          "name": "健策",
+          "role": "散熱",
+          "note": "VC 均熱板"
+        },
+        {
+          "symbol": "3596.TW",
+          "name": "智易",
+          "role": "AI 伺服器",
+          "note": "Switch / NIC 模組"
+        },
+        {
+          "symbol": "2382.TW",
+          "name": "廣達",
+          "role": "AI 伺服器",
+          "note": "GB200 主要 ODM"
+        },
+        {
+          "symbol": "3231.TW",
+          "name": "緯創",
+          "role": "AI 伺服器",
+          "note": "NVDA L10/L11 ODM"
+        },
+        {
+          "symbol": "3008.TW",
+          "name": "大立光",
+          "role": "光通訊",
+          "note": "CPO / 光模組（間接）"
+        },
+        {
+          "symbol": "6669.TW",
+          "name": "緯穎",
+          "role": "AI 伺服器",
+          "note": "Hyperscaler ODM"
+        }
+      ],
+      "expected_impact": "⚠️ NVDA 隔夜重挫 -3.81%，台股供應鏈開盤可能承壓"
+    }
+  ],
+  "summary": "昨夜 AMD 重挫 -5.97%（high 級訊號）— 留意 3 檔台股供應鏈開盤反應"
 }
