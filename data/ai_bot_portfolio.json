@@ -50,11 +50,6 @@
       "ai_readings": [
         {
           "v": "Bullish",
-          "c": 80,
-          "fp": "9afbac2a0bd2"
-        },
-        {
-          "v": "Bullish",
           "c": 85,
           "fp": "55ce12be2ffd"
         },
@@ -67,13 +62,21 @@
           "v": "Bullish",
           "c": 75,
           "fp": "5ad00ccf5aa0"
+        },
+        {
+          "v": "Bullish",
+          "c": 75,
+          "fp": "1e66b7a3d767"
         }
       ],
       "conf_low_count": 0,
       "conf_flip_count": 0,
       "reversal_votes": 0,
       "rs_weak_count": 0,
-      "last_rs": {}
+      "last_rs": {
+        "vs_taiex_pct": 2.25,
+        "label": "強勢"
+      }
     }
   },
   "history": [
@@ -2584,13 +2587,9 @@
     "5258.TW": "2026-12-23"
   },
   "pending_confirms": {
-    "2464.TW": {
-      "count": 1,
-      "last_seen": "2026-12-23 09:06:11"
-    },
     "3706.TW": {
-      "count": 1,
-      "last_seen": "2026-12-23 09:06:11"
+      "count": 2,
+      "last_seen": "2026-12-23 09:20:59"
     }
   },
   "settings": {
@@ -2623,24 +2622,23 @@
     "daily_individual_entry_limit": 3,
     "range_size_factor": 0.5
   },
-  "engine_updated_at": "2026-12-23 09:06:11",
+  "engine_updated_at": "2026-12-23 09:20:59",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-23 09:06:11",
-    "summary": "等待第二次 Bullish 確認（2 檔）",
-    "reason_zh": "已偵測到 2 檔訊號，需再一次 Bullish 才會進場：2464.TW, 3706.TW",
+    "timestamp": "2026-12-23 09:20:59",
+    "summary": "無符合進場條件",
+    "reason_zh": "目前所有自選股都未通過 AI 進場門檻：left_not_in_pool ×16；AI 判讀為 Neutral（需為 Bullish） ×7；AI 判讀為 Bearish（需為 Bullish） ×6",
     "exits": 0,
     "entries": 0,
     "reasons_breakdown": {
-      "verdict_Bearish": 7,
-      "verdict_Neutral": 5,
+      "verdict_Neutral": 7,
+      "verdict_Bearish": 6,
       "conf_below_80": 3,
       "market_open_safety_30min": 1,
-      "pending_confirm": 1,
       "left_not_in_pool": 16,
-      "left_not_near_ma60_13.4": 1
+      "left_not_near_ma60_9.9": 1
     },
-    "pending_confirms_count": 2,
+    "pending_confirms_count": 1,
     "evaluated_symbols": 17,
     "market_regime": "range",
     "market_regime_zh": "盤整",
@@ -4049,6 +4047,6 @@
       "usd_twd": 33.08,
       "us_worst": -4.6
     },
-    "updated_at": "2026-12-23 09:06:11"
+    "updated_at": "2026-12-23 09:20:59"
   }
 }
