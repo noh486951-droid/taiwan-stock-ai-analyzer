@@ -49,11 +49,6 @@
       "last_confidence": 75,
       "ai_readings": [
         {
-          "v": "Neutral",
-          "c": 60,
-          "fp": "1bf4fdc7e57e"
-        },
-        {
           "v": "Bearish",
           "c": 75,
           "fp": "2581dc83ec10"
@@ -67,14 +62,19 @@
           "v": "Bullish",
           "c": 75,
           "fp": "8b329da42249"
+        },
+        {
+          "v": "Bullish",
+          "c": 75,
+          "fp": "e512ed56d22e"
         }
       ],
       "conf_low_count": 0,
-      "conf_flip_count": 2,
+      "conf_flip_count": 1,
       "reversal_votes": 1,
-      "rs_weak_count": 4,
+      "rs_weak_count": 5,
       "last_rs": {
-        "vs_taiex_pct": -1.61,
+        "vs_taiex_pct": -1.71,
         "label": "弱勢"
       }
     }
@@ -2587,17 +2587,9 @@
     "5258.TW": "2026-12-23"
   },
   "pending_confirms": {
-    "3706.TW": {
-      "count": 2,
-      "last_seen": "2026-12-24 10:21:31"
-    },
     "3702.TW": {
-      "count": 1,
-      "last_seen": "2026-12-24 10:21:31"
-    },
-    "2374.TW": {
-      "count": 1,
-      "last_seen": "2026-12-24 10:21:31"
+      "count": 2,
+      "last_seen": "2026-12-24 10:35:44"
     }
   },
   "settings": {
@@ -2630,24 +2622,23 @@
     "daily_individual_entry_limit": 3,
     "range_size_factor": 0.5
   },
-  "engine_updated_at": "2026-12-24 10:21:31",
+  "engine_updated_at": "2026-12-24 10:35:44",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-24 10:21:31",
-    "summary": "等待第二次 Bullish 確認（2 檔）",
-    "reason_zh": "已偵測到 2 檔訊號，需再一次 Bullish 才會進場：3702.TW, 2374.TW",
+    "timestamp": "2026-12-24 10:35:44",
+    "summary": "無符合進場條件",
+    "reason_zh": "目前所有自選股都未通過 AI 進場門檻：left_not_in_pool ×16；AI 判讀為 Neutral（需為 Bullish） ×8；AI 判讀為 Bearish（需為 Bullish） ×4",
     "exits": 0,
     "entries": 0,
     "reasons_breakdown": {
-      "verdict_Neutral": 7,
+      "verdict_Neutral": 8,
       "verdict_Bearish": 4,
-      "conf_below_80": 3,
-      "pending_confirm": 2,
+      "conf_below_80": 4,
       "defense_mode_defensive_TAIEX 跌幅 -1.83% (≤-1.5%),新台幣急貶 USD/TWD 33.08": 1,
       "left_not_in_pool": 16,
       "already_held": 1
     },
-    "pending_confirms_count": 3,
+    "pending_confirms_count": 1,
     "evaluated_symbols": 17,
     "market_regime": "bear",
     "market_regime_zh": "空頭（跌破 20MA）",
@@ -4065,6 +4056,6 @@
       "usd_twd": 33.08,
       "us_worst": 1.75
     },
-    "updated_at": "2026-12-24 10:21:31"
+    "updated_at": "2026-12-24 10:35:44"
   }
 }
