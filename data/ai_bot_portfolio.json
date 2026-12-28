@@ -1,6 +1,6 @@
 {
   "uid": "ai_scout_bot",
-  "cash": 912294.75,
+  "cash": 1013760.25,
   "positions": {
     "3706.TW": {
       "shares": 1000,
@@ -47,13 +47,8 @@
       ],
       "realized_pnl_partial": 0.0,
       "entry_side": "right",
-      "last_confidence": 65,
+      "last_confidence": 85,
       "ai_readings": [
-        {
-          "v": "Bullish",
-          "c": 75,
-          "fp": "23b4420f20aa"
-        },
         {
           "v": "Neutral",
           "c": 65,
@@ -68,94 +63,21 @@
           "v": "Bearish",
           "c": 65,
           "fp": "7840084f9908"
+        },
+        {
+          "v": "Bearish",
+          "c": 85,
+          "fp": "0ac28646832a"
         }
       ],
       "conf_low_count": 0,
       "conf_flip_count": 2,
-      "reversal_votes": 1,
-      "rs_weak_count": 6,
+      "reversal_votes": 2,
+      "rs_weak_count": 7,
       "last_rs": {
-        "vs_taiex_pct": -6.28,
+        "vs_taiex_pct": -6.64,
         "label": "極弱"
       }
-    },
-    "2464.TW": {
-      "shares": 518,
-      "original_shares": 518,
-      "entry_price": 192.75,
-      "entry_cost": 99986.5,
-      "original_entry_cost": 99986.5,
-      "entry_date": "2026-12-28",
-      "entry_time": "2026-12-28 09:37:31",
-      "entry_verdict": "Bullish",
-      "entry_confidence": 85,
-      "target_price": 220.0,
-      "stop_loss": 169.22,
-      "ai_original_stop": 170.0,
-      "stop_adjustment_note": "widened (AI stop too tight: 22.75 < 23.54)",
-      "expected_hold_days": 10,
-      "signal_strength": "strong",
-      "name": "MIRLE AUTOMATION",
-      "entry_market_regime": "bear",
-      "range_size_factor": 1.0,
-      "entry_taiex": 38040.02,
-      "highest_price": 206.25,
-      "entry_atr": 15.69,
-      "trailing_stop": 198.53,
-      "trailing_activated": true,
-      "max_profit_pct": 7.0,
-      "profit_locked": true,
-      "profit_lock_stop": 198.53,
-      "scale_out_plan": [
-        {
-          "trigger_pct": 10.0,
-          "fraction": 0.3333333333333333,
-          "executed": false,
-          "executed_at": null,
-          "executed_price": null
-        },
-        {
-          "trigger_pct": 20.0,
-          "fraction": 0.3333333333333333,
-          "executed": false,
-          "executed_at": null,
-          "executed_price": null
-        }
-      ],
-      "realized_pnl_partial": 0.0,
-      "entry_side": "right",
-      "last_confidence": 85,
-      "ai_readings": [
-        {
-          "v": "Bullish",
-          "c": 85,
-          "fp": "10c701ade00f"
-        },
-        {
-          "v": "Bullish",
-          "c": 90,
-          "fp": "bb70dd7dc3c0"
-        },
-        {
-          "v": "Bullish",
-          "c": 85,
-          "fp": "5b0e19fbb1f5"
-        },
-        {
-          "v": "Bullish",
-          "c": 85,
-          "fp": "04c5b219ba70"
-        }
-      ],
-      "conf_low_count": 0,
-      "conf_flip_count": 0,
-      "reversal_votes": 0,
-      "rs_weak_count": 0,
-      "last_rs": {
-        "vs_taiex_pct": 6.08,
-        "label": "強勢"
-      },
-      "profit_lock_armed_at": "2026-12-28 10:37:58"
     }
   },
   "history": [
@@ -2631,12 +2553,40 @@
       "max_profit_pct": 8.38,
       "profit_locked": true,
       "profit_lock_stop_at_exit": 196.73
+    },
+    {
+      "sym": "2464.TW",
+      "name": "MIRLE AUTOMATION",
+      "shares": 518,
+      "entry_price": 192.75,
+      "entry_date": "2026-12-28",
+      "exit_price": 196.75,
+      "exit_date": "2026-12-28",
+      "exit_time": "2026-12-28 12:20:26",
+      "exit_reason": "profit_lock",
+      "pnl": 1479.0,
+      "pnl_pct": 1.48,
+      "hold_days": 0,
+      "entry_confidence": 85,
+      "entry_verdict": "Bullish",
+      "signal_strength": "strong",
+      "mode": "fixed",
+      "adjustments_count": 0,
+      "entry_side": "right",
+      "entry_market_regime": "bear",
+      "exit_market_regime": "bear",
+      "highest_price": 206.25,
+      "trailing_stop_at_exit": 198.53,
+      "trailing_activated": true,
+      "max_profit_pct": 7.0,
+      "profit_locked": true,
+      "profit_lock_stop_at_exit": 198.53
     }
   ],
   "stats": {
-    "total_trades": 90,
-    "win_trades": 46,
-    "total_pnl": 86086.25
+    "total_trades": 91,
+    "win_trades": 47,
+    "total_pnl": 87565.25
   },
   "cooldowns": {
     "00919.TW": "2026-06-15",
@@ -2692,12 +2642,13 @@
     "2313.TW": "2026-10-20",
     "2885.TW": "2026-10-26",
     "5258.TW": "2026-12-23",
-    "3036.TW": "2026-12-31"
+    "3036.TW": "2026-12-31",
+    "2464.TW": "2027-01-04"
   },
   "pending_confirms": {
     "2464.TW": {
-      "count": 3,
-      "last_seen": "2026-12-28 12:08:29"
+      "count": 4,
+      "last_seen": "2026-12-28 12:20:26"
     },
     "3036.TW": {
       "count": 3,
@@ -2734,23 +2685,24 @@
     "daily_individual_entry_limit": 3,
     "range_size_factor": 0.5
   },
-  "engine_updated_at": "2026-12-28 12:08:29",
+  "engine_updated_at": "2026-12-28 12:20:26",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-28 12:08:29",
-    "summary": "無符合進場條件",
-    "reason_zh": "目前所有自選股都未通過 AI 進場門檻：left_not_in_pool ×14；AI 判讀為 Bearish（需為 Bullish） ×11；AI 判讀為 Neutral（需為 Bullish） ×3",
-    "exits": 0,
+    "timestamp": "2026-12-28 12:20:26",
+    "summary": "出場 1 檔",
+    "reason_zh": "AI 已執行出場 1 檔",
+    "exits": 1,
     "entries": 0,
     "reasons_breakdown": {
       "verdict_Bearish": 11,
-      "conf_below_80": 1,
-      "verdict_Neutral": 3,
-      "already_held": 3,
-      "left_not_in_pool": 14
+      "verdict_Neutral": 5,
+      "defense_mode_defensive_TAIEX 跌幅 -1.56% (≤-1.5%),新台幣急貶 USD/TWD 33.08": 1,
+      "left_not_in_pool": 15,
+      "already_held": 1,
+      "left_not_near_ma60_18.2": 1
     },
     "pending_confirms_count": 2,
-    "evaluated_symbols": 16,
+    "evaluated_symbols": 17,
     "market_regime": "bear",
     "market_regime_zh": "空頭（跌破 20MA）",
     "taiex": 37447.01,
@@ -2759,7 +2711,7 @@
     "dynamic_threshold": 80,
     "base_threshold": 80,
     "regime_winrate": null,
-    "regime_sample_count": 4,
+    "regime_sample_count": 5,
     "macro_risk": {
       "level": "elevated",
       "score": 6,
@@ -2777,9 +2729,7 @@
       }
     },
     "macro_level_zh": "警戒（門檻加嚴）",
-    "sector_concentration": {
-      "AI自動化與設備": 1
-    }
+    "sector_concentration": {}
   },
   "initialized": true,
   "daily_snapshots": [
@@ -4155,13 +4105,13 @@
     },
     {
       "date": "2026-12-28",
-      "total_assets": 1086295.0,
-      "cash": 912295.0,
-      "positions_value": 174000.0,
-      "positions_count": 2,
-      "total_trades": 90,
-      "wins": 46,
-      "win_rate": 51.1
+      "total_assets": 1083960.0,
+      "cash": 1013760.0,
+      "positions_value": 70200.0,
+      "positions_count": 1,
+      "total_trades": 91,
+      "wins": 47,
+      "win_rate": 51.6
     }
   ],
   "defense_mode": {
@@ -4179,6 +4129,6 @@
       "usd_twd": 33.08,
       "us_worst": -0.9
     },
-    "updated_at": "2026-12-28 12:08:29"
+    "updated_at": "2026-12-28 12:20:26"
   }
 }
