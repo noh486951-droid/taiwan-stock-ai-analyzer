@@ -2539,21 +2539,25 @@
     "3036.TW": "2026-12-31"
   },
   "pending_confirms": {
-    "3702.TW": {
-      "count": 12,
-      "last_seen": "2026-12-24 13:20:46"
-    },
-    "6183.TW": {
+    "2891.TW": {
       "count": 1,
-      "last_seen": "2026-12-24 11:05:32"
-    },
-    "3036.TW": {
-      "count": 4,
-      "last_seen": "2026-12-24 13:35:41"
+      "last_seen": "2026-12-28 09:06:21"
     },
     "2382.TW": {
-      "count": 3,
-      "last_seen": "2026-12-24 13:35:41"
+      "count": 1,
+      "last_seen": "2026-12-28 09:06:21"
+    },
+    "3706.TW": {
+      "count": 1,
+      "last_seen": "2026-12-28 09:06:21"
+    },
+    "8046.TW": {
+      "count": 1,
+      "last_seen": "2026-12-28 09:06:21"
+    },
+    "2464.TW": {
+      "count": 1,
+      "last_seen": "2026-12-28 09:06:21"
     }
   },
   "settings": {
@@ -2586,17 +2590,26 @@
     "daily_individual_entry_limit": 3,
     "range_size_factor": 0.5
   },
-  "engine_updated_at": "2026-12-24 15:18:06",
+  "engine_updated_at": "2026-12-28 09:06:21",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-24 15:18:06",
-    "summary": "等待第二次 Bullish 確認（1 檔）",
-    "reason_zh": "已偵測到 1 檔訊號，需再一次 Bullish 才會進場：6183.TW",
+    "timestamp": "2026-12-28 09:06:21",
+    "summary": "等待第二次 Bullish 確認（5 檔）",
+    "reason_zh": "已偵測到 5 檔訊號，需再一次 Bullish 才會進場：2891.TW, 2382.TW, 3706.TW",
     "exits": 0,
     "entries": 0,
-    "reasons_breakdown": {},
-    "pending_confirms_count": 4,
-    "evaluated_symbols": 4,
+    "reasons_breakdown": {
+      "pending_confirm": 3,
+      "verdict_Neutral": 6,
+      "conf_below_80": 5,
+      "verdict_Bearish": 1,
+      "market_open_safety_30min": 2,
+      "left_not_in_pool": 15,
+      "left_not_near_ma60_7.7": 1,
+      "left_not_near_ma60_15.9": 1
+    },
+    "pending_confirms_count": 5,
+    "evaluated_symbols": 17,
     "market_regime": "bear",
     "market_regime_zh": "空頭（跌破 20MA）",
     "taiex": 38040.02,
@@ -2607,22 +2620,22 @@
     "regime_winrate": null,
     "regime_sample_count": 4,
     "macro_risk": {
-      "level": "elevated",
-      "score": 6,
+      "level": "normal",
+      "score": 4,
       "triggers": [
         "美 10 年期殖利率 5.03%（資金成本壓力）",
-        "USD/TWD 33.04（新台幣大幅貶值）"
+        "USD/TWD 32.99（新台幣偏弱）"
       ],
       "details": {
-        "vix": 15.68,
+        "vix": 14.82,
         "us10y": 5.03,
-        "usd_twd": 33.04,
-        "nvda_change": 4.36,
-        "sox_change": 1.75,
+        "usd_twd": 32.99,
+        "nvda_change": 0.72,
+        "sox_change": -0.9,
         "taiex_change": 2.06
       }
     },
-    "macro_level_zh": "警戒（門檻加嚴）",
+    "macro_level_zh": "正常",
     "sector_concentration": {}
   },
   "initialized": true,
@@ -3996,23 +4009,33 @@
       "total_trades": 90,
       "wins": 46,
       "win_rate": 51.1
+    },
+    {
+      "date": "2026-12-28",
+      "total_assets": 1086086.0,
+      "cash": 1086086.0,
+      "positions_value": 0,
+      "positions_count": 0,
+      "total_trades": 90,
+      "wins": 46,
+      "win_rate": 51.1
     }
   ],
   "defense_mode": {
     "level": "normal",
     "reasons": [
-      "新台幣急貶 USD/TWD 33.04",
+      "新台幣急貶 USD/TWD 32.99",
       "⚡台股脫鉤：TAIEX 當日 +2.06% 無視美股隔夜，防禦 defensive→normal"
     ],
     "triggers": {
-      "nvda": 4.36,
-      "sox": 1.75,
+      "nvda": 0.72,
+      "sox": -0.9,
       "nasdaq": null,
       "taiex": 2.06,
-      "vix": 15.68,
-      "usd_twd": 33.04,
-      "us_worst": 1.75
+      "vix": 14.82,
+      "usd_twd": 32.99,
+      "us_worst": -0.9
     },
-    "updated_at": "2026-12-24 15:18:06"
+    "updated_at": "2026-12-28 09:06:21"
   }
 }
