@@ -47,20 +47,25 @@
       ],
       "realized_pnl_partial": 0.0,
       "entry_side": "right",
-      "last_confidence": 80,
+      "last_confidence": 55,
       "ai_readings": [
         {
           "v": "Bearish",
           "c": 80,
           "fp": "731411be57a8"
+        },
+        {
+          "v": "Neutral",
+          "c": 55,
+          "fp": "5f5d0c1bd9fb"
         }
       ],
       "conf_low_count": 0,
-      "conf_flip_count": 0,
+      "conf_flip_count": 1,
       "reversal_votes": 1,
-      "rs_weak_count": 1,
+      "rs_weak_count": 2,
       "last_rs": {
-        "vs_taiex_pct": -2.45,
+        "vs_taiex_pct": -3.39,
         "label": "極弱"
       }
     },
@@ -84,11 +89,11 @@
       "entry_market_regime": "bear",
       "range_size_factor": 1.0,
       "entry_taiex": 38040.02,
-      "highest_price": 194.75,
+      "highest_price": 197.75,
       "entry_atr": 15.69,
       "trailing_stop": null,
       "trailing_activated": false,
-      "max_profit_pct": 1.04,
+      "max_profit_pct": 2.59,
       "profit_locked": false,
       "profit_lock_stop": null,
       "scale_out_plan": [
@@ -115,6 +120,11 @@
           "v": "Bullish",
           "c": 85,
           "fp": "466b923e439e"
+        },
+        {
+          "v": "Bullish",
+          "c": 85,
+          "fp": "3227b567af36"
         }
       ],
       "conf_low_count": 0,
@@ -122,7 +132,7 @@
       "reversal_votes": 0,
       "rs_weak_count": 0,
       "last_rs": {
-        "vs_taiex_pct": 3.54,
+        "vs_taiex_pct": 5.51,
         "label": "強勢"
       }
     }
@@ -2665,8 +2675,8 @@
   },
   "pending_confirms": {
     "2464.TW": {
-      "count": 1,
-      "last_seen": "2026-12-28 09:51:15"
+      "count": 2,
+      "last_seen": "2026-12-28 10:08:40"
     }
   },
   "settings": {
@@ -2699,12 +2709,12 @@
     "daily_individual_entry_limit": 3,
     "range_size_factor": 0.5
   },
-  "engine_updated_at": "2026-12-28 09:51:15",
+  "engine_updated_at": "2026-12-28 10:08:40",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-28 09:51:15",
-    "summary": "等待第二次 Bullish 確認（1 檔）",
-    "reason_zh": "已偵測到 1 檔訊號，需再一次 Bullish 才會進場：2464.TW",
+    "timestamp": "2026-12-28 10:08:40",
+    "summary": "無符合進場條件",
+    "reason_zh": "目前所有自選股都未通過 AI 進場門檻：left_not_in_pool ×15；AI 判讀為 Bearish（需為 Bullish） ×9；AI 判讀為 Neutral（需為 Bullish） ×7",
     "exits": 0,
     "entries": 0,
     "reasons_breakdown": {
@@ -4119,9 +4129,9 @@
     },
     {
       "date": "2026-12-28",
-      "total_assets": 1083751.0,
+      "total_assets": 1086141.0,
       "cash": 912295.0,
-      "positions_value": 171456.0,
+      "positions_value": 173846.0,
       "positions_count": 2,
       "total_trades": 90,
       "wins": 46,
@@ -4143,6 +4153,6 @@
       "usd_twd": 32.99,
       "us_worst": -0.9
     },
-    "updated_at": "2026-12-28 09:51:15"
+    "updated_at": "2026-12-28 10:08:40"
   }
 }
