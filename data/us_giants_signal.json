@@ -1,66 +1,66 @@
 {
-  "updated_at": "2026-12-29 10:12:20",
+  "updated_at": "2026-12-29 12:38:41",
   "giants": [
     {
       "name": "NVDA",
-      "price": NaN,
-      "change_pct": NaN,
+      "price": 141.85,
+      "change_pct": 0.01,
       "severity": null,
       "date": "2026-12-28"
     },
     {
       "name": "AAPL",
-      "price": NaN,
-      "change_pct": NaN,
+      "price": 343.76,
+      "change_pct": -0.55,
       "severity": null,
       "date": "2026-12-28"
     },
     {
       "name": "TSLA",
-      "price": NaN,
-      "change_pct": NaN,
-      "severity": null,
+      "price": 385.83,
+      "change_pct": -1.95,
+      "severity": "low",
       "date": "2026-12-28"
     },
     {
       "name": "AVGO",
-      "price": NaN,
-      "change_pct": NaN,
+      "price": 404.12,
+      "change_pct": 1.44,
       "severity": null,
       "date": "2026-12-28"
     },
     {
       "name": "META",
-      "price": NaN,
-      "change_pct": NaN,
+      "price": 729.11,
+      "change_pct": -1.06,
       "severity": null,
       "date": "2026-12-28"
     },
     {
       "name": "AMD",
-      "price": NaN,
-      "change_pct": NaN,
+      "price": 484.13,
+      "change_pct": 0.63,
       "severity": null,
       "date": "2026-12-28"
     },
     {
       "name": "MU",
-      "price": NaN,
-      "change_pct": NaN,
-      "severity": null,
+      "price": 746.26,
+      "change_pct": -1.81,
+      "severity": "low",
       "date": "2026-12-28"
     },
     {
       "name": "GOOGL",
-      "price": NaN,
-      "change_pct": NaN,
+      "price": 290.16,
+      "change_pct": -0.94,
       "severity": null,
       "date": "2026-12-28"
     },
     {
       "name": "MSFT",
-      "price": NaN,
-      "change_pct": NaN,
+      "price": 463.73,
+      "change_pct": -0.62,
       "severity": null,
       "date": "2026-12-28"
     },
@@ -72,6 +72,73 @@
       "date": "2026-12-28"
     }
   ],
-  "supply_chain_alerts": [],
-  "summary": "昨夜美股龍頭波動平穩，無顯著供應鏈訊號"
+  "supply_chain_alerts": [
+    {
+      "us": "TSLA",
+      "us_change_pct": -1.95,
+      "us_direction": "下跌",
+      "severity": "low",
+      "tw_targets": [
+        {
+          "symbol": "2308.TW",
+          "name": "台達電",
+          "role": "電源",
+          "note": "車用充電 / 電源模組"
+        },
+        {
+          "symbol": "2354.TW",
+          "name": "鴻準",
+          "role": "機構件",
+          "note": "電池外殼 / 機構件"
+        },
+        {
+          "symbol": "3034.TW",
+          "name": "聯詠",
+          "role": "車用 IC",
+          "note": "車用顯示驅動"
+        },
+        {
+          "symbol": "2317.TW",
+          "name": "鴻海",
+          "role": "代工",
+          "note": "Cybertruck / 4680 電池模組部分供應"
+        },
+        {
+          "symbol": "1303.TW",
+          "name": "南亞",
+          "role": "上游",
+          "note": "電池銅箔基板上游"
+        },
+        {
+          "symbol": "2049.TW",
+          "name": "上銀",
+          "role": "機械",
+          "note": "電動車產線設備"
+        }
+      ],
+      "expected_impact": "⚠️ TSLA 隔夜下跌 -1.95%，台股供應鏈開盤可能承壓"
+    },
+    {
+      "us": "MU",
+      "us_change_pct": -1.81,
+      "us_direction": "下跌",
+      "severity": "low",
+      "tw_targets": [
+        {
+          "symbol": "2408.TW",
+          "name": "南亞科",
+          "role": "競爭",
+          "note": "DRAM 全球競爭"
+        },
+        {
+          "symbol": "3702.TW",
+          "name": "大聯大",
+          "role": "通路",
+          "note": "記憶體通路"
+        }
+      ],
+      "expected_impact": "⚠️ MU 隔夜下跌 -1.81%，台股供應鏈開盤可能承壓"
+    }
+  ],
+  "summary": "昨夜 2 檔美股龍頭出現中等以下波動，台股供應鏈影響有限"
 }
