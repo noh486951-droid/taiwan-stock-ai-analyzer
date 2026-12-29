@@ -1,6 +1,6 @@
 {
   "uid": "ai_scout_bot",
-  "cash": 1013760.25,
+  "cash": 972051.25,
   "positions": {
     "3706.TW": {
       "shares": 1000,
@@ -52,11 +52,6 @@
         {
           "v": "Neutral",
           "c": 65,
-          "fp": "7ff803850cbd"
-        },
-        {
-          "v": "Neutral",
-          "c": 65,
           "fp": "49c7246cae40"
         },
         {
@@ -68,16 +63,67 @@
           "v": "Neutral",
           "c": 65,
           "fp": "1d8cf600be0c"
+        },
+        {
+          "v": "Neutral",
+          "c": 65,
+          "fp": "65ae42dc19b9"
         }
       ],
       "conf_low_count": 0,
       "conf_flip_count": 3,
       "reversal_votes": 0,
-      "rs_weak_count": 17,
+      "rs_weak_count": 18,
       "last_rs": {
-        "vs_taiex_pct": -0.65,
+        "vs_taiex_pct": -1.03,
         "label": "弱勢"
       }
+    },
+    "2356.TW": {
+      "shares": 1000,
+      "original_shares": 1000,
+      "entry_price": 41.65,
+      "entry_cost": 41709.0,
+      "original_entry_cost": 41709.0,
+      "entry_date": "2026-12-29",
+      "entry_time": "2026-12-29 10:39:30",
+      "entry_verdict": "Bullish",
+      "entry_confidence": 85,
+      "target_price": 44.0,
+      "stop_loss": 39.04,
+      "ai_original_stop": 40.0,
+      "stop_adjustment_note": "widened (AI stop too tight: 1.65 < 2.61)",
+      "expected_hold_days": 8,
+      "signal_strength": "strong",
+      "name": "INVENTEC CORP",
+      "entry_market_regime": "bear",
+      "range_size_factor": 1.0,
+      "entry_taiex": 38655.85,
+      "highest_price": 41.65,
+      "entry_atr": 1.74,
+      "trailing_stop": null,
+      "trailing_activated": false,
+      "max_profit_pct": 0,
+      "profit_locked": false,
+      "profit_lock_stop": null,
+      "scale_out_plan": [
+        {
+          "trigger_pct": 10.0,
+          "fraction": 0.3333333333333333,
+          "executed": false,
+          "executed_at": null,
+          "executed_price": null
+        },
+        {
+          "trigger_pct": 20.0,
+          "fraction": 0.3333333333333333,
+          "executed": false,
+          "executed_at": null,
+          "executed_price": null
+        }
+      ],
+      "realized_pnl_partial": 0.0,
+      "entry_side": "right"
     }
   },
   "history": [
@@ -2647,20 +2693,16 @@
   },
   "pending_confirms": {
     "8046.TW": {
-      "count": 4,
-      "last_seen": "2026-12-29 10:21:24"
+      "count": 5,
+      "last_seen": "2026-12-29 10:39:30"
     },
     "2451.TW": {
-      "count": 2,
-      "last_seen": "2026-12-29 10:21:24"
+      "count": 3,
+      "last_seen": "2026-12-29 10:39:30"
     },
-    "2356.TW": {
+    "2376.TW": {
       "count": 1,
-      "last_seen": "2026-12-29 10:21:24"
-    },
-    "00919.TW": {
-      "count": 1,
-      "last_seen": "2026-12-29 10:21:24"
+      "last_seen": "2026-12-29 10:39:30"
     }
   },
   "settings": {
@@ -2693,26 +2735,27 @@
     "daily_individual_entry_limit": 3,
     "range_size_factor": 0.5
   },
-  "engine_updated_at": "2026-12-29 10:21:24",
+  "engine_updated_at": "2026-12-29 10:39:30",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-29 10:21:24",
-    "summary": "等待第二次 Bullish 確認（2 檔）",
-    "reason_zh": "已偵測到 2 檔訊號，需再一次 Bullish 才會進場：2356.TW, 00919.TW",
+    "timestamp": "2026-12-29 10:39:30",
+    "summary": "進場 1 檔",
+    "reason_zh": "AI 已執行進場 1 檔",
     "exits": 0,
-    "entries": 0,
+    "entries": 1,
     "reasons_breakdown": {
       "conf_below_80": 3,
-      "verdict_Bearish": 5,
-      "verdict_Neutral": 5,
-      "pending_confirm": 2,
+      "verdict_Bearish": 6,
+      "verdict_Neutral": 4,
+      "pending_confirm": 1,
       "rs_weak_entry_弱勢": 1,
-      "day_gain_hot_7.72_over_3.0": 1,
-      "left_not_in_pool": 15,
-      "left_not_near_ma60_17.0": 1,
+      "day_gain_hot_7.06_over_3.0": 1,
+      "left_not_in_pool": 14,
+      "already_held": 1,
+      "left_not_near_ma60_16.8": 1,
       "left_not_near_ma60_17.1": 1
     },
-    "pending_confirms_count": 4,
+    "pending_confirms_count": 3,
     "evaluated_symbols": 17,
     "market_regime": "bear",
     "market_regime_zh": "空頭（跌破 20MA）",
@@ -4126,10 +4169,10 @@
     },
     {
       "date": "2026-12-29",
-      "total_assets": 1083860.0,
-      "cash": 1013760.0,
-      "positions_value": 70100.0,
-      "positions_count": 1,
+      "total_assets": 1083801.0,
+      "cash": 972051.0,
+      "positions_value": 111750.0,
+      "positions_count": 2,
       "total_trades": 91,
       "wins": 47,
       "win_rate": 51.6
@@ -4150,6 +4193,6 @@
       "usd_twd": 33.06,
       "us_worst": 0.84
     },
-    "updated_at": "2026-12-29 10:21:24"
+    "updated_at": "2026-12-29 10:39:30"
   }
 }
