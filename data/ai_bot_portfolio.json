@@ -50,11 +50,6 @@
       "last_confidence": 65,
       "ai_readings": [
         {
-          "v": "Bullish",
-          "c": 75,
-          "fp": "3339fc5f66ed"
-        },
-        {
           "v": "Neutral",
           "c": 65,
           "fp": "1d8cf600be0c"
@@ -68,14 +63,19 @@
           "v": "Neutral",
           "c": 65,
           "fp": "7ddd6c10f075"
+        },
+        {
+          "v": "Neutral",
+          "c": 65,
+          "fp": "4f1e5c6c674f"
         }
       ],
       "conf_low_count": 0,
-      "conf_flip_count": 3,
+      "conf_flip_count": 4,
       "reversal_votes": 0,
-      "rs_weak_count": 19,
+      "rs_weak_count": 20,
       "last_rs": {
-        "vs_taiex_pct": -1.52,
+        "vs_taiex_pct": -1.81,
         "label": "弱勢"
       }
     },
@@ -99,11 +99,11 @@
       "entry_market_regime": "bear",
       "range_size_factor": 1.0,
       "entry_taiex": 38655.85,
-      "highest_price": 41.65,
+      "highest_price": 41.9,
       "entry_atr": 1.74,
       "trailing_stop": null,
       "trailing_activated": false,
-      "max_profit_pct": 0,
+      "max_profit_pct": 0.6,
       "profit_locked": false,
       "profit_lock_stop": null,
       "scale_out_plan": [
@@ -124,12 +124,17 @@
       ],
       "realized_pnl_partial": 0.0,
       "entry_side": "right",
-      "last_confidence": 70,
+      "last_confidence": 80,
       "ai_readings": [
         {
           "v": "Bullish",
           "c": 70,
           "fp": "974358c20779"
+        },
+        {
+          "v": "Bullish",
+          "c": 80,
+          "fp": "8613514f08f6"
         }
       ],
       "conf_low_count": 0,
@@ -137,8 +142,8 @@
       "reversal_votes": 0,
       "rs_weak_count": 0,
       "last_rs": {
-        "vs_taiex_pct": -0.05,
-        "label": "平盤"
+        "vs_taiex_pct": 0.55,
+        "label": "跟漲"
       }
     }
   },
@@ -2709,16 +2714,16 @@
   },
   "pending_confirms": {
     "8046.TW": {
-      "count": 6,
-      "last_seen": "2026-12-29 10:51:29"
+      "count": 7,
+      "last_seen": "2026-12-29 11:10:14"
     },
     "2451.TW": {
-      "count": 4,
-      "last_seen": "2026-12-29 10:51:29"
+      "count": 5,
+      "last_seen": "2026-12-29 11:10:14"
     },
-    "2376.TW": {
-      "count": 2,
-      "last_seen": "2026-12-29 10:51:29"
+    "2356.TW": {
+      "count": 1,
+      "last_seen": "2026-12-29 11:10:14"
     }
   },
   "settings": {
@@ -2751,24 +2756,24 @@
     "daily_individual_entry_limit": 3,
     "range_size_factor": 0.5
   },
-  "engine_updated_at": "2026-12-29 10:51:29",
+  "engine_updated_at": "2026-12-29 11:10:14",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-29 10:51:29",
-    "summary": "無符合進場條件",
-    "reason_zh": "目前所有自選股都未通過 AI 進場門檻：left_not_in_pool ×14；AI 判讀為 Bearish（需為 Bullish） ×6；信心度低於門檻（80） ×4",
+    "timestamp": "2026-12-29 11:10:14",
+    "summary": "等待第二次 Bullish 確認（1 檔）",
+    "reason_zh": "已偵測到 1 檔訊號，需再一次 Bullish 才會進場：2356.TW",
     "exits": 0,
     "entries": 0,
     "reasons_breakdown": {
       "conf_below_80": 4,
-      "verdict_Bearish": 6,
-      "verdict_Neutral": 4,
-      "ma5_extended_3.9_over_3": 1,
+      "verdict_Bearish": 5,
+      "verdict_Neutral": 5,
+      "pending_confirm": 1,
       "rs_weak_entry_弱勢": 1,
-      "ma5_extended_5.4_over_5.0": 1,
+      "ma5_extended_6.0_over_5.0": 1,
       "left_not_in_pool": 14,
       "already_held": 1,
-      "left_not_near_ma60_16.8": 1,
+      "left_not_near_ma60_17.2": 1,
       "left_not_near_ma60_16.4": 1
     },
     "pending_confirms_count": 3,
@@ -4185,9 +4190,9 @@
     },
     {
       "date": "2026-12-29",
-      "total_assets": 1083551.0,
+      "total_assets": 1083751.0,
       "cash": 972051.0,
-      "positions_value": 111500.0,
+      "positions_value": 111700.0,
       "positions_count": 2,
       "total_trades": 91,
       "wins": 47,
@@ -4209,6 +4214,6 @@
       "usd_twd": 33.06,
       "us_worst": 0.84
     },
-    "updated_at": "2026-12-29 10:51:29"
+    "updated_at": "2026-12-29 11:10:14"
   }
 }
