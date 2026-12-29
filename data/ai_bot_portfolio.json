@@ -47,13 +47,8 @@
       ],
       "realized_pnl_partial": 0.0,
       "entry_side": "right",
-      "last_confidence": 85,
+      "last_confidence": 75,
       "ai_readings": [
-        {
-          "v": "Bearish",
-          "c": 80,
-          "fp": "21e90f7f6dca"
-        },
         {
           "v": "Bearish",
           "c": 85,
@@ -68,14 +63,19 @@
           "v": "Bearish",
           "c": 85,
           "fp": "c2d0fde84244"
+        },
+        {
+          "v": "Bearish",
+          "c": 75,
+          "fp": "4482ca53c8df"
         }
       ],
       "conf_low_count": 0,
       "conf_flip_count": 0,
       "reversal_votes": 4,
-      "rs_weak_count": 11,
+      "rs_weak_count": 12,
       "last_rs": {
-        "vs_taiex_pct": -7.78,
+        "vs_taiex_pct": -8.48,
         "label": "極弱"
       }
     }
@@ -2646,13 +2646,13 @@
     "2464.TW": "2027-01-04"
   },
   "pending_confirms": {
-    "2464.TW": {
-      "count": 7,
-      "last_seen": "2026-12-28 13:09:36"
+    "2376.TW": {
+      "count": 1,
+      "last_seen": "2026-12-29 09:07:20"
     },
-    "3036.TW": {
-      "count": 3,
-      "last_seen": "2026-12-28 11:53:11"
+    "2451.TW": {
+      "count": 1,
+      "last_seen": "2026-12-29 09:07:20"
     }
   },
   "settings": {
@@ -2685,22 +2685,30 @@
     "daily_individual_entry_limit": 3,
     "range_size_factor": 0.5
   },
-  "engine_updated_at": "2026-12-28 15:57:18",
+  "engine_updated_at": "2026-12-29 09:07:20",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-28 15:57:18",
-    "summary": "自選股清單為空",
-    "reason_zh": "沒有自選股可供 AI 掃描，請先加入自選股。",
+    "timestamp": "2026-12-29 09:07:20",
+    "summary": "等待第二次 Bullish 確認（2 檔）",
+    "reason_zh": "已偵測到 2 檔訊號，需再一次 Bullish 才會進場：2376.TW, 2451.TW",
     "exits": 0,
     "entries": 0,
-    "reasons_breakdown": {},
+    "reasons_breakdown": {
+      "verdict_Neutral": 6,
+      "verdict_Bearish": 6,
+      "conf_below_80": 3,
+      "pending_confirm": 2,
+      "left_not_in_pool": 15,
+      "left_not_near_ma60_16.3": 1,
+      "left_not_near_ma60_17.3": 1
+    },
     "pending_confirms_count": 2,
-    "evaluated_symbols": 4,
+    "evaluated_symbols": 17,
     "market_regime": "bear",
     "market_regime_zh": "空頭（跌破 20MA）",
-    "taiex": 37870.34,
-    "taiex_ma20": 38859.0,
-    "taiex_ma60": 42482.3,
+    "taiex": 38040.02,
+    "taiex_ma20": 38930.89,
+    "taiex_ma60": 42644.99,
     "dynamic_threshold": 80,
     "base_threshold": 80,
     "regime_winrate": null,
@@ -2709,16 +2717,16 @@
       "level": "elevated",
       "score": 6,
       "triggers": [
-        "美 10 年期殖利率 5.03%（資金成本壓力）",
-        "USD/TWD 33.04（新台幣大幅貶值）"
+        "美 10 年期殖利率 5.04%（資金成本壓力）",
+        "USD/TWD 33.06（新台幣大幅貶值）"
       ],
       "details": {
-        "vix": 14.82,
-        "us10y": 5.03,
-        "usd_twd": 33.04,
-        "nvda_change": 0.72,
-        "sox_change": -0.9,
-        "taiex_change": -0.45
+        "vix": 15.43,
+        "us10y": 5.04,
+        "usd_twd": 33.06,
+        "nvda_change": 0.01,
+        "sox_change": 0.84,
+        "taiex_change": 2.06
       }
     },
     "macro_level_zh": "警戒（門檻加嚴）",
@@ -4105,22 +4113,33 @@
       "total_trades": 91,
       "wins": 47,
       "win_rate": 51.6
+    },
+    {
+      "date": "2026-12-29",
+      "total_assets": 1083060.0,
+      "cash": 1013760.0,
+      "positions_value": 69300.0,
+      "positions_count": 1,
+      "total_trades": 91,
+      "wins": 47,
+      "win_rate": 51.6
     }
   ],
   "defense_mode": {
-    "level": "defensive",
+    "level": "normal",
     "reasons": [
-      "新台幣急貶 USD/TWD 33.04"
+      "新台幣急貶 USD/TWD 33.06",
+      "⚡台股脫鉤：TAIEX 當日 +2.06% 無視美股隔夜，防禦 defensive→normal"
     ],
     "triggers": {
-      "nvda": 0.72,
-      "sox": -0.9,
+      "nvda": 0.01,
+      "sox": 0.84,
       "nasdaq": null,
-      "taiex": -0.45,
-      "vix": 14.82,
-      "usd_twd": 33.04,
-      "us_worst": -0.9
+      "taiex": 2.06,
+      "vix": 15.43,
+      "usd_twd": 33.06,
+      "us_worst": 0.01
     },
-    "updated_at": "2026-12-28 15:57:18"
+    "updated_at": "2026-12-29 09:07:20"
   }
 }
