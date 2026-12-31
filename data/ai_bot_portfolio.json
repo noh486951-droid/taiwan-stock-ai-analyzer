@@ -47,13 +47,8 @@
       ],
       "realized_pnl_partial": 0.0,
       "entry_side": "right",
-      "last_confidence": 80,
+      "last_confidence": 85,
       "ai_readings": [
-        {
-          "v": "Bullish",
-          "c": 75,
-          "fp": "90871241caa6"
-        },
         {
           "v": "Neutral",
           "c": 55,
@@ -68,6 +63,11 @@
           "v": "Bullish",
           "c": 80,
           "fp": "49322a2491c3"
+        },
+        {
+          "v": "Bullish",
+          "c": 85,
+          "fp": "643f6efea129"
         }
       ],
       "conf_low_count": 0,
@@ -128,11 +128,6 @@
       "ai_readings": [
         {
           "v": "Neutral",
-          "c": 60,
-          "fp": "c209a7d6dfaf"
-        },
-        {
-          "v": "Neutral",
           "c": 55,
           "fp": "d7be578ff537"
         },
@@ -145,6 +140,11 @@
           "v": "Neutral",
           "c": 55,
           "fp": "4c4093a9b8fc"
+        },
+        {
+          "v": "Neutral",
+          "c": 55,
+          "fp": "47e50e9c4a92"
         }
       ],
       "conf_low_count": 0,
@@ -2724,12 +2724,12 @@
   },
   "pending_confirms": {
     "2603.TW": {
-      "count": 1,
-      "last_seen": "2026-12-31 09:08:36"
+      "count": 2,
+      "last_seen": "2026-12-31 09:21:08"
     },
     "4938.TW": {
-      "count": 1,
-      "last_seen": "2026-12-31 09:08:36"
+      "count": 2,
+      "last_seen": "2026-12-31 09:21:08"
     }
   },
   "settings": {
@@ -2762,18 +2762,18 @@
     "daily_individual_entry_limit": 3,
     "range_size_factor": 0.5
   },
-  "engine_updated_at": "2026-12-31 09:08:36",
+  "engine_updated_at": "2026-12-31 09:21:08",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-31 09:08:36",
-    "summary": "等待第二次 Bullish 確認（2 檔）",
-    "reason_zh": "已偵測到 2 檔訊號，需再一次 Bullish 才會進場：2603.TW, 4938.TW",
+    "timestamp": "2026-12-31 09:21:08",
+    "summary": "無符合進場條件",
+    "reason_zh": "目前所有自選股都未通過 AI 進場門檻：left_not_in_pool ×17；AI 判讀為 Neutral（需為 Bullish） ×9；信心度低於門檻（80） ×5",
     "exits": 0,
     "entries": 0,
     "reasons_breakdown": {
-      "verdict_Neutral": 8,
-      "conf_below_80": 6,
-      "pending_confirm": 2,
+      "verdict_Neutral": 9,
+      "conf_below_80": 5,
+      "market_open_safety_30min": 2,
       "verdict_Bearish": 1,
       "left_not_in_pool": 17
     },
@@ -4236,6 +4236,6 @@
       "usd_twd": 33.06,
       "us_worst": -2.46
     },
-    "updated_at": "2026-12-31 09:08:36"
+    "updated_at": "2026-12-31 09:21:08"
   }
 }
