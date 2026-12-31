@@ -47,13 +47,8 @@
       ],
       "realized_pnl_partial": 0.0,
       "entry_side": "right",
-      "last_confidence": 50,
+      "last_confidence": 55,
       "ai_readings": [
-        {
-          "v": "Bullish",
-          "c": 70,
-          "fp": "8d1ddd5c2279"
-        },
         {
           "v": "Neutral",
           "c": 60,
@@ -68,15 +63,20 @@
           "v": "Neutral",
           "c": 50,
           "fp": "1c92723262f0"
+        },
+        {
+          "v": "Neutral",
+          "c": 55,
+          "fp": "6848b98c701c"
         }
       ],
       "conf_low_count": 0,
-      "conf_flip_count": 3,
+      "conf_flip_count": 4,
       "reversal_votes": 0,
       "rs_weak_count": 0,
       "last_rs": {
-        "vs_taiex_pct": 0.55,
-        "label": "跟漲"
+        "vs_taiex_pct": 0.45,
+        "label": "平盤"
       }
     }
   },
@@ -2675,13 +2675,17 @@
     "3706.TW": "2027-01-07"
   },
   "pending_confirms": {
-    "4938.TW": {
-      "count": 11,
-      "last_seen": "2026-12-31 11:36:01"
-    },
     "1513.TW": {
+      "count": 2,
+      "last_seen": "2026-12-31 11:51:13"
+    },
+    "2603.TW": {
       "count": 1,
-      "last_seen": "2026-12-31 11:41:30"
+      "last_seen": "2026-12-31 11:51:13"
+    },
+    "2301.TW": {
+      "count": 1,
+      "last_seen": "2026-12-31 11:51:13"
     }
   },
   "settings": {
@@ -2714,22 +2718,24 @@
     "daily_individual_entry_limit": 3,
     "range_size_factor": 0.5
   },
-  "engine_updated_at": "2026-12-31 11:41:30",
+  "engine_updated_at": "2026-12-31 11:51:13",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-31 11:41:30",
-    "summary": "等待第二次 Bullish 確認（1 檔）",
-    "reason_zh": "已偵測到 1 檔訊號，需再一次 Bullish 才會進場：1513.TW",
+    "timestamp": "2026-12-31 11:51:13",
+    "summary": "等待第二次 Bullish 確認（2 檔）",
+    "reason_zh": "已偵測到 2 檔訊號，需再一次 Bullish 才會進場：2603.TW, 2301.TW",
     "exits": 0,
     "entries": 0,
     "reasons_breakdown": {
-      "verdict_Bearish": 1,
-      "verdict_Neutral": 1,
-      "pending_confirm": 1,
-      "left_not_in_pool": 3
+      "verdict_Bearish": 8,
+      "conf_below_80": 1,
+      "pending_confirm": 2,
+      "verdict_Neutral": 5,
+      "defense_mode_defensive_美股隔夜走弱 -2.46% (≤-2%),新台幣急貶 USD/TWD 33.07": 1,
+      "left_not_in_pool": 17
     },
-    "pending_confirms_count": 2,
-    "evaluated_symbols": 3,
+    "pending_confirms_count": 3,
+    "evaluated_symbols": 17,
     "market_regime": "range",
     "market_regime_zh": "盤整",
     "taiex": 38912.1,
@@ -4162,9 +4168,9 @@
     },
     {
       "date": "2026-12-31",
-      "total_assets": 1082197.0,
+      "total_assets": 1081647.0,
       "cash": 1040547.0,
-      "positions_value": 41650.0,
+      "positions_value": 41100.0,
       "positions_count": 1,
       "total_trades": 92,
       "wins": 47,
@@ -4186,6 +4192,6 @@
       "usd_twd": 33.07,
       "us_worst": -2.46
     },
-    "updated_at": "2026-12-31 11:41:30"
+    "updated_at": "2026-12-31 11:51:13"
   }
 }
