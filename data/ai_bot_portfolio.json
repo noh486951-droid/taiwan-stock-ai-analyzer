@@ -47,13 +47,8 @@
       ],
       "realized_pnl_partial": 0.0,
       "entry_side": "right",
-      "last_confidence": 85,
+      "last_confidence": 60,
       "ai_readings": [
-        {
-          "v": "Neutral",
-          "c": 55,
-          "fp": "75321bebc6d1"
-        },
         {
           "v": "Neutral",
           "c": 60,
@@ -68,15 +63,20 @@
           "v": "Bullish",
           "c": 85,
           "fp": "643f6efea129"
+        },
+        {
+          "v": "Neutral",
+          "c": 60,
+          "fp": "23742f41e5da"
         }
       ],
       "conf_low_count": 0,
       "conf_flip_count": 2,
       "reversal_votes": 0,
-      "rs_weak_count": 0,
+      "rs_weak_count": 1,
       "last_rs": {
-        "vs_taiex_pct": 2.32,
-        "label": "強勢"
+        "vs_taiex_pct": -0.59,
+        "label": "弱勢"
       }
     },
     "2356.TW": {
@@ -124,13 +124,8 @@
       ],
       "realized_pnl_partial": 0.0,
       "entry_side": "right",
-      "last_confidence": 55,
+      "last_confidence": 65,
       "ai_readings": [
-        {
-          "v": "Neutral",
-          "c": 55,
-          "fp": "d7be578ff537"
-        },
         {
           "v": "Neutral",
           "c": 50,
@@ -145,15 +140,20 @@
           "v": "Neutral",
           "c": 55,
           "fp": "47e50e9c4a92"
+        },
+        {
+          "v": "Bullish",
+          "c": 65,
+          "fp": "7ddb7c9311cb"
         }
       ],
       "conf_low_count": 0,
-      "conf_flip_count": 4,
+      "conf_flip_count": 3,
       "reversal_votes": 0,
       "rs_weak_count": 0,
       "last_rs": {
-        "vs_taiex_pct": 0.23,
-        "label": "平盤"
+        "vs_taiex_pct": 0.57,
+        "label": "跟漲"
       }
     }
   },
@@ -2724,12 +2724,20 @@
   },
   "pending_confirms": {
     "2603.TW": {
-      "count": 2,
-      "last_seen": "2026-12-31 09:21:08"
+      "count": 3,
+      "last_seen": "2026-12-31 09:37:22"
     },
     "4938.TW": {
-      "count": 2,
-      "last_seen": "2026-12-31 09:21:08"
+      "count": 3,
+      "last_seen": "2026-12-31 09:37:22"
+    },
+    "1513.TW": {
+      "count": 1,
+      "last_seen": "2026-12-31 09:37:22"
+    },
+    "2301.TW": {
+      "count": 1,
+      "last_seen": "2026-12-31 09:37:22"
     }
   },
   "settings": {
@@ -2762,22 +2770,24 @@
     "daily_individual_entry_limit": 3,
     "range_size_factor": 0.5
   },
-  "engine_updated_at": "2026-12-31 09:21:08",
+  "engine_updated_at": "2026-12-31 09:37:22",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-31 09:21:08",
-    "summary": "無符合進場條件",
-    "reason_zh": "目前所有自選股都未通過 AI 進場門檻：left_not_in_pool ×17；AI 判讀為 Neutral（需為 Bullish） ×9；信心度低於門檻（80） ×5",
+    "timestamp": "2026-12-31 09:37:22",
+    "summary": "等待第二次 Bullish 確認（2 檔）",
+    "reason_zh": "已偵測到 2 檔訊號，需再一次 Bullish 才會進場：1513.TW, 2301.TW",
     "exits": 0,
     "entries": 0,
     "reasons_breakdown": {
-      "verdict_Neutral": 9,
-      "conf_below_80": 5,
-      "market_open_safety_30min": 2,
-      "verdict_Bearish": 1,
+      "verdict_Neutral": 5,
+      "conf_below_80": 2,
+      "conf_80_below_90": 1,
+      "verdict_Bearish": 6,
+      "conf_85_below_90": 2,
+      "pending_confirm": 1,
       "left_not_in_pool": 17
     },
-    "pending_confirms_count": 2,
+    "pending_confirms_count": 4,
     "evaluated_symbols": 17,
     "market_regime": "range",
     "market_regime_zh": "盤整",
@@ -4211,9 +4221,9 @@
     },
     {
       "date": "2026-12-31",
-      "total_assets": 1083401.0,
+      "total_assets": 1082451.0,
       "cash": 972051.0,
-      "positions_value": 111350.0,
+      "positions_value": 110400.0,
       "positions_count": 2,
       "total_trades": 91,
       "wins": 47,
@@ -4236,6 +4246,6 @@
       "usd_twd": 33.06,
       "us_worst": -2.46
     },
-    "updated_at": "2026-12-31 09:21:08"
+    "updated_at": "2026-12-31 09:37:22"
   }
 }
