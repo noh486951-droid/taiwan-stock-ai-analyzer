@@ -47,13 +47,8 @@
       ],
       "realized_pnl_partial": 0.0,
       "entry_side": "right",
-      "last_confidence": 65,
+      "last_confidence": 50,
       "ai_readings": [
-        {
-          "v": "Neutral",
-          "c": 65,
-          "fp": "6d05a4cce0be"
-        },
         {
           "v": "Bullish",
           "c": 70,
@@ -68,6 +63,11 @@
           "v": "Neutral",
           "c": 65,
           "fp": "d58f0a14fd37"
+        },
+        {
+          "v": "Neutral",
+          "c": 50,
+          "fp": "1c92723262f0"
         }
       ],
       "conf_low_count": 0,
@@ -2676,16 +2676,8 @@
   },
   "pending_confirms": {
     "4938.TW": {
-      "count": 10,
-      "last_seen": "2026-12-31 11:20:35"
-    },
-    "2301.TW": {
-      "count": 5,
-      "last_seen": "2026-12-31 11:20:35"
-    },
-    "1513.TW": {
-      "count": 2,
-      "last_seen": "2026-12-31 11:20:35"
+      "count": 11,
+      "last_seen": "2026-12-31 11:36:01"
     }
   },
   "settings": {
@@ -2718,23 +2710,22 @@
     "daily_individual_entry_limit": 3,
     "range_size_factor": 0.5
   },
-  "engine_updated_at": "2026-12-31 11:20:35",
+  "engine_updated_at": "2026-12-31 11:36:01",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-31 11:20:35",
+    "timestamp": "2026-12-31 11:36:01",
     "summary": "無符合進場條件",
-    "reason_zh": "目前所有自選股都未通過 AI 進場門檻：left_not_in_pool ×17；AI 判讀為 Bearish（需為 Bullish） ×6；AI 判讀為 Neutral（需為 Bullish） ×6",
+    "reason_zh": "目前所有自選股都未通過 AI 進場門檻：left_not_in_pool ×17；AI 判讀為 Neutral（需為 Bullish） ×7；信心度低於門檻（80） ×5",
     "exits": 0,
     "entries": 0,
     "reasons_breakdown": {
-      "verdict_Bearish": 6,
-      "verdict_Neutral": 6,
-      "conf_below_80": 2,
-      "conf_85_below_90": 2,
+      "verdict_Neutral": 7,
+      "verdict_Bearish": 4,
+      "conf_below_80": 5,
       "conf_80_below_90": 1,
       "left_not_in_pool": 17
     },
-    "pending_confirms_count": 3,
+    "pending_confirms_count": 1,
     "evaluated_symbols": 17,
     "market_regime": "range",
     "market_regime_zh": "盤整",
@@ -4193,6 +4184,6 @@
       "usd_twd": 33.06,
       "us_worst": -2.46
     },
-    "updated_at": "2026-12-31 11:20:35"
+    "updated_at": "2026-12-31 11:36:01"
   }
 }
