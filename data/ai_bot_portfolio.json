@@ -1,84 +1,7 @@
 {
   "uid": "ai_scout_bot",
-  "cash": 972051.25,
+  "cash": 1040547.25,
   "positions": {
-    "3706.TW": {
-      "shares": 1000,
-      "original_shares": 1000,
-      "entry_price": 73.7,
-      "entry_cost": 73805.0,
-      "original_entry_cost": 73805.0,
-      "entry_date": "2026-12-28",
-      "entry_time": "2026-12-28 09:37:31",
-      "entry_verdict": "Bullish",
-      "entry_confidence": 85,
-      "target_price": 85.0,
-      "stop_loss": 65.0,
-      "ai_original_stop": 65.0,
-      "stop_adjustment_note": "unchanged",
-      "expected_hold_days": 12,
-      "signal_strength": "strong",
-      "name": "MITAC HOLDINGS CORPORATION",
-      "entry_market_regime": "bear",
-      "range_size_factor": 1.0,
-      "entry_taiex": 38040.02,
-      "highest_price": 73.7,
-      "entry_atr": 2.98,
-      "trailing_stop": null,
-      "trailing_activated": false,
-      "max_profit_pct": 0,
-      "profit_locked": false,
-      "profit_lock_stop": null,
-      "scale_out_plan": [
-        {
-          "trigger_pct": 10.0,
-          "fraction": 0.3333333333333333,
-          "executed": false,
-          "executed_at": null,
-          "executed_price": null
-        },
-        {
-          "trigger_pct": 20.0,
-          "fraction": 0.3333333333333333,
-          "executed": false,
-          "executed_at": null,
-          "executed_price": null
-        }
-      ],
-      "realized_pnl_partial": 0.0,
-      "entry_side": "right",
-      "last_confidence": 55,
-      "ai_readings": [
-        {
-          "v": "Bullish",
-          "c": 85,
-          "fp": "643f6efea129"
-        },
-        {
-          "v": "Neutral",
-          "c": 60,
-          "fp": "23742f41e5da"
-        },
-        {
-          "v": "Bullish",
-          "c": 75,
-          "fp": "b9cd1ff0342f"
-        },
-        {
-          "v": "Neutral",
-          "c": 55,
-          "fp": "7bab9902030f"
-        }
-      ],
-      "conf_low_count": 0,
-      "conf_flip_count": 2,
-      "reversal_votes": 0,
-      "rs_weak_count": 1,
-      "last_rs": {
-        "vs_taiex_pct": -1.1,
-        "label": "弱勢"
-      }
-    },
     "2356.TW": {
       "shares": 1000,
       "original_shares": 1000,
@@ -124,13 +47,8 @@
       ],
       "realized_pnl_partial": 0.0,
       "entry_side": "right",
-      "last_confidence": 75,
+      "last_confidence": 50,
       "ai_readings": [
-        {
-          "v": "Neutral",
-          "c": 55,
-          "fp": "47e50e9c4a92"
-        },
         {
           "v": "Bullish",
           "c": 65,
@@ -145,6 +63,11 @@
           "v": "Bullish",
           "c": 75,
           "fp": "12616ed245d4"
+        },
+        {
+          "v": "Neutral",
+          "c": 50,
+          "fp": "68b9a5dd6794"
         }
       ],
       "conf_low_count": 0,
@@ -152,7 +75,7 @@
       "reversal_votes": 0,
       "rs_weak_count": 0,
       "last_rs": {
-        "vs_taiex_pct": 0.99,
+        "vs_taiex_pct": 0.84,
         "label": "跟漲"
       }
     }
@@ -2658,12 +2581,40 @@
       "max_profit_pct": 7.0,
       "profit_locked": true,
       "profit_lock_stop_at_exit": 198.53
+    },
+    {
+      "sym": "3706.TW",
+      "name": "MITAC HOLDINGS CORPORATION",
+      "shares": 1000,
+      "entry_price": 73.7,
+      "entry_date": "2026-12-28",
+      "exit_price": 68.8,
+      "exit_date": "2026-12-31",
+      "exit_time": "2026-12-31 10:23:10",
+      "exit_reason": "signal_flip",
+      "pnl": -5309.0,
+      "pnl_pct": -7.19,
+      "hold_days": 3,
+      "entry_confidence": 85,
+      "entry_verdict": "Bullish",
+      "signal_strength": "strong",
+      "mode": "fixed",
+      "adjustments_count": 0,
+      "entry_side": "right",
+      "entry_market_regime": "bear",
+      "exit_market_regime": "range",
+      "highest_price": 73.7,
+      "trailing_stop_at_exit": null,
+      "trailing_activated": false,
+      "max_profit_pct": 0,
+      "profit_locked": false,
+      "profit_lock_stop_at_exit": null
     }
   ],
   "stats": {
-    "total_trades": 91,
+    "total_trades": 92,
     "win_trades": 47,
-    "total_pnl": 87565.25
+    "total_pnl": 82256.25
   },
   "cooldowns": {
     "00919.TW": "2026-06-15",
@@ -2720,16 +2671,25 @@
     "2885.TW": "2026-10-26",
     "5258.TW": "2026-12-23",
     "3036.TW": "2026-12-31",
-    "2464.TW": "2027-01-04"
+    "2464.TW": "2027-01-04",
+    "3706.TW": "2027-01-07"
   },
   "pending_confirms": {
-    "2603.TW": {
-      "count": 5,
-      "last_seen": "2026-12-31 10:07:04"
-    },
     "4938.TW": {
-      "count": 5,
-      "last_seen": "2026-12-31 10:07:04"
+      "count": 6,
+      "last_seen": "2026-12-31 10:23:10"
+    },
+    "1513.TW": {
+      "count": 4,
+      "last_seen": "2026-12-31 10:23:10"
+    },
+    "2301.TW": {
+      "count": 1,
+      "last_seen": "2026-12-31 10:23:10"
+    },
+    "2353.TW": {
+      "count": 1,
+      "last_seen": "2026-12-31 10:23:10"
     }
   },
   "settings": {
@@ -2762,26 +2722,30 @@
     "daily_individual_entry_limit": 3,
     "range_size_factor": 0.5
   },
-  "engine_updated_at": "2026-12-31 10:19:22",
+  "engine_updated_at": "2026-12-31 10:23:10",
   "has_password": false,
   "last_engine_status": {
-    "timestamp": "2026-12-31 10:19:22",
-    "summary": "無符合進場條件",
-    "reason_zh": "目前所有自選股都未通過 AI 進場門檻：left_not_in_pool ×3；AI 判讀為 Bearish（需為 Bullish） ×2；信心度低於門檻（80） ×1",
-    "exits": 0,
+    "timestamp": "2026-12-31 10:23:10",
+    "summary": "出場 1 檔",
+    "reason_zh": "AI 已執行出場 1 檔",
+    "exits": 1,
     "entries": 0,
     "reasons_breakdown": {
-      "verdict_Bearish": 2,
-      "conf_below_80": 1,
-      "left_not_in_pool": 3
+      "verdict_Neutral": 5,
+      "conf_below_80": 2,
+      "verdict_Bearish": 6,
+      "conf_80_below_90": 1,
+      "conf_85_below_90": 1,
+      "pending_confirm": 2,
+      "left_not_in_pool": 17
     },
-    "pending_confirms_count": 2,
-    "evaluated_symbols": 3,
+    "pending_confirms_count": 4,
+    "evaluated_symbols": 17,
     "market_regime": "range",
     "market_regime_zh": "盤整",
-    "taiex": 38763.2,
-    "taiex_ma20": 38602.91,
-    "taiex_ma60": 42169.7,
+    "taiex": 38774.44,
+    "taiex_ma20": 38741.75,
+    "taiex_ma60": 42329.53,
     "dynamic_threshold": 85,
     "base_threshold": 80,
     "regime_winrate": 0.286,
@@ -2791,15 +2755,15 @@
       "score": 6,
       "triggers": [
         "美 10 年期殖利率 5.06%（資金成本壓力）",
-        "USD/TWD 33.05（新台幣大幅貶值）"
+        "USD/TWD 33.06（新台幣大幅貶值）"
       ],
       "details": {
         "vix": 16.82,
         "us10y": 5.06,
-        "usd_twd": 33.05,
-        "nvda_change": NaN,
+        "usd_twd": 33.06,
+        "nvda_change": -2.46,
         "sox_change": -1.49,
-        "taiex_change": -0.03
+        "taiex_change": 2.39
       }
     },
     "macro_level_zh": "警戒（門檻加嚴）",
@@ -4209,29 +4173,31 @@
     },
     {
       "date": "2026-12-31",
-      "total_assets": 1087401.0,
-      "cash": 972051.0,
-      "positions_value": 115350.0,
-      "positions_count": 2,
-      "total_trades": 91,
+      "total_assets": 1081647.0,
+      "cash": 1040547.0,
+      "positions_value": 41100.0,
+      "positions_count": 1,
+      "total_trades": 92,
       "wins": 47,
-      "win_rate": 51.6
+      "win_rate": 51.1
     }
   ],
   "defense_mode": {
-    "level": "defensive",
+    "level": "normal",
     "reasons": [
-      "新台幣急貶 USD/TWD 33.05"
+      "美股隔夜走弱 -2.46% (≤-2%)",
+      "新台幣急貶 USD/TWD 33.06",
+      "⚡台股脫鉤：TAIEX 當日 +2.39% 無視美股隔夜，防禦 defensive→normal"
     ],
     "triggers": {
-      "nvda": null,
+      "nvda": -2.46,
       "sox": -1.49,
       "nasdaq": null,
-      "taiex": -0.03,
+      "taiex": 2.39,
       "vix": 16.82,
-      "usd_twd": 33.05,
-      "us_worst": -1.49
+      "usd_twd": 33.06,
+      "us_worst": -2.46
     },
-    "updated_at": "2026-12-31 10:19:22"
+    "updated_at": "2026-12-31 10:23:10"
   }
 }
